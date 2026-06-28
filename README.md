@@ -3,7 +3,7 @@
 <p align="center">Free · Open-source · 99+ languages (Chinese &amp; Japanese first-class) · No shared API key</p>
 
 <p align="center">
-  <img src="multi-ai-models-single-interface/public-mvp-site/assets/app.PNG" alt="Voice2Text — speech to text in any language" width="860" />
+  <img src="multi-ai-models-single-interface/assets/app.PNG" alt="Voice2Text — speech to text in any language" width="860" />
 </p>
 
 ---
@@ -12,7 +12,13 @@
 
 **Voice2Text** is a free, open-source voice-to-text (ASR) product for **web and mobile**. Instead of locking into a single engine, the user can **switch between multiple AI models** — a Chinese model, a Japanese model, Whisper, and more — all behind **one clean interface**. A smart **orchestrator** keeps transcription working even when an individual model goes down or hits its daily quota.
 
-This repository currently contains the **MVP marketing + waitlist site** (with a full interactive app preview), the **research/architecture knowledge base**, and the **waitlist backend** (Supabase + Resend). The production transcription app is the next phase.
+This repository currently contains three things:
+
+1. **The MVP marketing + waitlist site** — a zero-dependency static site with a full interactive app preview (`multi-ai-models-single-interface/site/`).
+2. **The research / architecture knowledge base** — every decision, model comparison, and design note (`core-concept/`).
+3. **The waitlist backend** — Supabase Edge Functions + Resend email (`waitingList-service/`).
+
+The production transcription app is the next phase (see [Roadmap](#roadmap)).
 
 **Design principles**
 - **Free + open-source**, ideally **no credit card** required.
@@ -35,7 +41,7 @@ This repository currently contains the **MVP marketing + waitlist site** (with a
 
 ## App preview
 
-The site ships a complete **concept design** of the product — **36 mobile + 36 desktop** screens covering the full journey (onboarding → record → transcribe → edit / translate / export → settings), shown in a slider/carousel with Mobile/Desktop tabs. Open the site (below) and visit **App preview**.
+The site ships a complete **concept design** of the product — **36 mobile + 36 desktop** screens (`assets/mobile/`, `assets/web/`) covering the full journey (onboarding → record → transcribe → edit / translate / export → settings), shown in a slider/carousel with Mobile/Desktop tabs. Open the site (below) and visit the **App preview** section.
 
 ---
 
@@ -89,36 +95,37 @@ Full comparison (params, window, quota, languages, speed, accuracy, license) in 
 ```
 Voice2Text/
 ├── core-concept/                     Knowledge base (research, architecture, decisions)
-│   ├── 01-requirements-gathering.md      08-multi-model-orchestration.md
-│   ├── 02-stt-models-comparison.md       09-supported-languages.md
-│   ├── 03-rnd-recommendations.md         10-seo-analysis.md
-│   ├── 04-tech-stack-architecture.md     models-comparison.html
-│   ├── 05-build-phases.md            ·   06-sources-references.md  ·  07-whisper-free-guide.md
+│   ├── 01-requirements-gathering.md      06-sources-references.md
+│   ├── 02-stt-models-comparison.md       07-whisper-free-guide.md
+│   ├── 03-rnd-recommendations.md         08-multi-model-orchestration.md
+│   ├── 04-tech-stack-architecture.md     09-supported-languages.md
+│   ├── 05-build-phases.md                10-seo-analysis.md
+│   └── README.md                         (start here — index + reading order)
 │
 ├── multi-ai-models-single-interface/ The website (HTML/CSS/JS, zero deps)
-│   ├── assets/                       shared source: styles.css, app.js, validate.js,
-│   │                                 logo/favicon/og-image, mobile/ (36 svg), web/ (36 svg), app.PNG
-│   ├── public-site/   Solution/      working source pages (full set + deep-dives)
-│   ├── public-mvp-site/   🌍          PUBLIC deploy — self-contained, trimmed nav (no business pages)
-│   ├── private-mvp-site/  🔒          ADMIN deploy  — self-contained, full site (solutions/pricing/architecture)
+│   ├── assets/                       Source assets: styles.css, app.js, validate.js,
+│   │                                 logo/favicon/og-image, app.PNG, mobile/ (36 svg), web/ (36 svg)
+│   ├── site/   🌍                     THE DEPLOYABLE SITE — self-contained static site:
+│   │                                 index.html (landing) + waitlist.html + privacy.html,
+│   │                                 section source fragments, bundled assets/, robots.txt, sitemap.xml
 │   ├── tests/  package.json          unit tests (`npm test`)
-│   └── .env / .env.example           frontend config (Supabase URL + anon key + function URLs)
+│   └── .env.example                  frontend config template (Supabase URL + anon key + function URLs)
 │
 └── waitingList-service/              Backend (Supabase + Resend)
     ├── supabase/schema.sql           waitlist (email, country, language, goal) / votes / comments + RLS
     └── supabase/functions/           join-waitlist (+Resend) · submit-feedback (vote/comment) · get-feedback
 ```
 
-> The two **deployable** sites are `public-mvp-site/` (public) and `private-mvp-site/` (admin) — each is **self-contained** (bundles its own `assets/`) so it can be deployed at its own root as a separate website. `public-site/` + `Solution/` are the original working copies.
+> The deployable artifact is **`multi-ai-models-single-interface/site/`** — a self-contained static site (bundles its own `assets/`) that can be served at its own root. The top-level `assets/` folder is the shared source those bundles are built from.
 
 ---
 
 ## Getting started
 
-**Preview locally** — just open the site in a browser (works fully offline in demo mode, with votes/comments/waitlist stored in `localStorage`):
+**Preview locally** — just open the site in a browser (works fully offline in **demo mode**, with votes/comments/waitlist stored in `localStorage`):
 
 ```
-multi-ai-models-single-interface/public-mvp-site/index.html
+multi-ai-models-single-interface/site/index.html
 ```
 
 **Run the tests:**
@@ -130,23 +137,58 @@ npm test          # Node 18+ (built-in runner) — email-regex + required-field 
 
 ---
 
+## Demo mode vs. live mode
+
+The site works with **no backend at all**. With an empty `CONFIG`, it runs in **demo mode**: votes, comments, and waitlist entries are stored in the browser's `localStorage` and nothing is sent anywhere.
+
+To go **live**, deploy the backend in [`waitingList-service/`](waitingList-service/) and fill the `CONFIG` block at the top of [`multi-ai-models-single-interface/assets/app.js`](multi-ai-models-single-interface/assets/app.js):
+
+```js
+const CONFIG = {
+  supabaseUrl:     "https://<your-project>.supabase.co",
+  supabaseAnonKey: "<your-anon-key>",
+  waitlistFn:      "https://<your-project>.supabase.co/functions/v1/join-waitlist",
+  feedbackFn:      "https://<your-project>.supabase.co/functions/v1/submit-feedback",
+  feedbackGetFn:   "https://<your-project>.supabase.co/functions/v1/get-feedback"
+};
+```
+
+The page automatically **leaves demo mode** once `waitlistFn` is set, and POSTs to your backend.
+
+---
+
 ## Deployment
 
-Each MVP folder is a standalone static site (no build step). Deploy each as its own **Cloudflare Pages** project:
+The site is a standalone static site with **no build step**. Deploy the `multi-ai-models-single-interface/site/` folder to **Cloudflare Pages**:
 
-| Folder | Audience | Notes |
-|--------|----------|-------|
-| `public-mvp-site/` | Public | Trimmed nav; business pages removed |
-| `private-mvp-site/` | Investors / buyers (admin) | Full site incl. solutions, pricing, architecture |
+**Option 1 — Dashboard (no build):** Workers & Pages → **Create → Pages → Connect to Git** → Build command: *(none)* · Root/output directory: `multi-ai-models-single-interface/site`.
+
+**Option 2 — Wrangler CLI:**
+```bash
+npm i -g wrangler
+wrangler pages deploy multi-ai-models-single-interface/site --project-name voice2text
+```
 
 **Connect the backend (optional — the site works in demo mode without it):**
-1. Create a free **Supabase** project → run `waitingList-service/supabase/schema.sql`.
+
+```
+Cloudflare Pages (site/index.html)
+        │  POST (anon key)
+        ▼
+Supabase Edge Functions ──► Postgres (waitlist / votes / comments)
+        │
+        └──► Resend ──► confirmation email
+```
+
+1. Create a free **Supabase** project → run [`waitingList-service/supabase/schema.sql`](waitingList-service/supabase/schema.sql).
 2. Create a free **Resend** API key.
 3. `supabase secrets set RESEND_API_KEY=… FROM_EMAIL=… SERVICE_ROLE_KEY=…`
-4. Deploy the 3 functions: `supabase functions deploy join-waitlist --no-verify-jwt` (also `submit-feedback`, `get-feedback`).
-5. Fill the `CONFIG` block at the top of `assets/app.js` (`supabaseUrl`, `supabaseAnonKey`, `waitlistFn`, `feedbackFn`, `feedbackGetFn`) — the site then leaves demo mode and uses live data. Values are documented in `.env.example`.
+4. Deploy the 3 functions (`--no-verify-jwt`): `join-waitlist`, `submit-feedback`, `get-feedback`.
+5. Fill the `CONFIG` block in `assets/app.js` (see [above](#demo-mode-vs-live-mode)) — the site then uses live data.
 
-> Set each site's real domain in its `sitemap.xml`, `robots.txt`, and the canonical/OG URLs. Convert `og-image.svg` → PNG (1200×630) and place it at the site root for reliable social previews.
+Full backend setup, API contract, and production-hardening checklist: [`waitingList-service/README.md`](waitingList-service/README.md).
+
+> Before a real launch: set the real domain in `site/sitemap.xml`, `site/robots.txt`, and the canonical/OG URLs, and convert `og-image.svg` → PNG (1200×630) for reliable social previews.
 
 ---
 
@@ -165,7 +207,7 @@ Two env files, split by trust (both git-ignored; the `.example` versions are com
 
 ## Documentation
 
-The `core-concept/` folder is the project's knowledge base:
+The [`core-concept/`](core-concept/) folder is the project's knowledge base — **start with its [README](core-concept/README.md)** for the index and reading order.
 
 | Doc | Topic |
 |-----|-------|
@@ -174,6 +216,7 @@ The `core-concept/` folder is the project's knowledge base:
 | [03](core-concept/03-rnd-recommendations.md) | R&D trade-offs & recommended picks |
 | [04](core-concept/04-tech-stack-architecture.md) | Tech-stack options, engine interface, API contract |
 | [05](core-concept/05-build-phases.md) | Phased delivery plan |
+| [06](core-concept/06-sources-references.md) | Research sources & references |
 | [07](core-concept/07-whisper-free-guide.md) | Free Whisper — 3 no-card routes |
 | [08](core-concept/08-multi-model-orchestration.md) | Multi-model orchestration + shared-key fix + risks |
 | [09](core-concept/09-supported-languages.md) | Supported languages + model routing |
@@ -187,7 +230,7 @@ The `core-concept/` folder is the project's knowledge base:
 - [x] Marketing + waitlist site (multi-page, app preview, charts, voting)
 - [x] Backend (Supabase + Resend): waitlist, voting, comments, live data, validated forms
 - [x] Tests (email regex + required-field validation)
-- [ ] Connect the live waitlist (Supabase + Resend keys) and deploy the two sites
+- [ ] Connect the live waitlist (Supabase + Resend keys) and deploy the site
 - [ ] **Product app — Phase 1:** Python/FastAPI ASR gateway (engine interface, Groq Whisper + self-hosted `faster-whisper` fallback, 16 kHz resample, chunking)
 - [ ] **Phase 2:** React web app (record/upload, language picker, transcript, export)
 - [ ] **Phase 3:** orchestrator (fallback chains + quota guard) + per-user rate limiting

@@ -7,8 +7,6 @@
 
 Legend: ✅ = no credit card needed to start · 💳 = credit card required · ⭐ = top pick for this project
 
-> 🖥️ **For a polished, filterable browser view of all this, open [`models-comparison.html`](models-comparison.html)** (search box + category chips: Frontier / Multilingual / Edge / CN-JP / Free-hosted). This markdown is the text mirror.
-
 ---
 
 ## A0. 🆕 Frontier open-source audio models (2025–2026) — the latest wave

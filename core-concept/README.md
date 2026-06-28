@@ -19,7 +19,6 @@ This is read as: **prefer 100% free + open-source options that do NOT require a 
 |------|----------------|
 | [01-requirements-gathering.md](01-requirements-gathering.md) | Functional & non-functional requirements, user stories, scope, MVP vs later, open questions |
 | [02-stt-models-comparison.md](02-stt-models-comparison.md) | **The big one** — every free/OSS voice-to-text model with size, quota, params, window size, sample rate, languages, speed, accuracy, credit-card need (incl. 2025–26 frontier models: VibeVoice-ASR, Qwen3-ASR, Voxtral, Kimi-Audio, GLM-4-Voice) |
-| [models-comparison.html](models-comparison.html) | 🖥️ **Open in a browser** — same data as a polished, searchable, filterable table (chips: Frontier / Multilingual / Edge / CN-JP / Free-hosted). Best for quick scanning. |
 | [03-rnd-recommendations.md](03-rnd-recommendations.md) | R&D findings, trade-offs, and the recommended model picks per platform/use-case |
 | [07-whisper-free-guide.md](07-whisper-free-guide.md) | 🎯 **Free Whisper deep-dive** — is it free (yes, MIT), 3 free no-card routes (hosted API / self-host / in-browser), runtimes, hardware guide, copy-paste code |
 | [04-tech-stack-architecture.md](04-tech-stack-architecture.md) | Both tech-stack options (Option A: React + Flutter + Python · Option B: React + React Native + Java), architecture diagrams, pros/cons |

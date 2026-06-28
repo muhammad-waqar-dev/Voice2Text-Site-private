@@ -1,84 +1,78 @@
 # multi-ai-models-single-interface
 
-The **MVP concept + waitlist landing page** for Voice2Text — a free, open-source voice-to-text app where users switch between multiple AI models behind **one interface**, with automatic orchestration.
+The **MVP concept + waitlist site** for Voice2Text — a free, open-source voice-to-text app where users switch between multiple AI models behind **one interface**, with automatic orchestration.
 
-This is a **single static HTML file** (`index.html`) designed to be hosted on **Cloudflare Pages**. It explains the idea, the challenges, the 4 feasible solutions, shows comparison charts, and collects **waitlist signups + votes + comments**.
+> 📖 **The full project README lives at the repo root: [`../README.md`](../README.md).** This file only covers what's specific to this folder.
 
 ---
 
-## What's on the page (`index.html`)
+## Layout
 
-| Section | Content |
-|---|---|
-| Hero + **Jarvis-style diagram** | Animated SVG: a central **Orchestrator** hub connected to multiple model nodes (Whisper, SenseVoice, Qwen3-ASR, Vosk, Kotoba, Groq, Moonshine) |
-| What we're building | The single-interface, multi-model vision |
-| **Two concepts** | Concept A (user picks model) vs Concept B (AI orchestration), and how they compose |
-| Real-world problems | Plain-language definitions + problems for end users (quota, downtime, language, latency, privacy, cost) |
-| ⚠️ Shared-API-key trap | Why one `.env` key for a public app fails + the fix table (self-host / per-user limits / orchestrator / BYOK) |
-| Challenges | Output normalization, quota/failover, licensing, abuse, privacy, cost |
-| **4 solutions** | ① Free-Cloud ($3) · ② CPU Self-Host ($12) · ③ Hybrid ⭐ ($25) · ④ GPU ($120) — with limitations, use cases, price bands |
-| **Charts** (inline SVG) | Pricing bar · Performance/accuracy bar · Multi-factor radar · Overall ranking · **live User-Likes** |
-| **Vote + comment slider** | Tap-to-vote (updates the likes chart) + a sliding testimonial carousel + **5-star rating** |
-| **Waitlist form** | Email + preferred solution + language + goal |
+```
+multi-ai-models-single-interface/
+├── assets/            Source assets — styles.css, app.js, validate.js,
+│                      logo/favicon/og-image, app.PNG, mobile/ (36 svg), web/ (36 svg)
+├── site/   🌍         THE DEPLOYABLE SITE (self-contained, bundles its own assets/)
+│   ├── index.html         landing page (hero · concept · solutions · app preview · charts · vote)
+│   ├── waitlist.html      waitlist signup
+│   ├── privacy.html       privacy notice
+│   ├── *.html             section source fragments used to assemble the landing page
+│   ├── assets/            bundled copy of ../assets
+│   └── robots.txt · sitemap.xml
+├── tests/             unit tests for the form validators
+├── package.json       `npm test` → node --test
+└── .env.example       frontend config template (mirrored into CONFIG in assets/app.js)
+```
 
-> ✅ **Zero dependencies.** Everything — text, the animated diagram, the charts (hand-rolled inline SVG), voting, comments, and forms — is self-contained and works **fully offline**. No CDN, no build step, no internet required to view.
+It's a **zero-dependency static site** — text, the animated orchestrator diagram, the charts (hand-rolled inline SVG), voting, comments, and forms are all self-contained and work **fully offline**. No CDN, no build step.
+
+---
+
+## Preview & test
+
+```bash
+# Preview — open in a browser (runs in demo mode: data stored in localStorage)
+site/index.html
+
+# Test the validators
+npm test          # Node 18+
+```
 
 ---
 
 ## Demo mode vs. live mode
 
-Open `index.html` directly and it runs in **DEMO mode**: votes, comments, and waitlist entries are stored in the browser's `localStorage`. Nothing is sent anywhere.
-
-To go **live**, deploy the backend in [`../waitingList-service/`](../waitingList-service/) (Supabase + Resend), then fill in the `CONFIG` block near the bottom of `index.html`:
+With an empty `CONFIG`, the site runs in **demo mode** (votes/comments/waitlist stored in `localStorage`). To go live, deploy [`../waitingList-service/`](../waitingList-service/) and fill the `CONFIG` block at the **top of [`assets/app.js`](assets/app.js)**:
 
 ```js
 const CONFIG = {
   supabaseUrl:     "https://<your-project>.supabase.co",
   supabaseAnonKey: "<your-anon-key>",
   waitlistFn:      "https://<your-project>.supabase.co/functions/v1/join-waitlist",
-  feedbackFn:      "https://<your-project>.supabase.co/functions/v1/submit-feedback"
+  feedbackFn:      "https://<your-project>.supabase.co/functions/v1/submit-feedback",
+  feedbackGetFn:   "https://<your-project>.supabase.co/functions/v1/get-feedback"
 };
 ```
-Once `waitlistFn` is set, the page leaves demo mode and POSTs to your backend automatically.
+
+The page automatically leaves demo mode once `waitlistFn` is set.
 
 ---
 
-## Deploy to Cloudflare Pages (static hosting)
+## Deploy (Cloudflare Pages, no build)
 
-**Option 1 — Dashboard (no build):**
-1. Push this folder to a Git repo.
-2. Cloudflare Dashboard → **Workers & Pages → Create → Pages → Connect to Git**.
-3. Build command: *(none)* · Output directory: `multi-ai-models-single-interface` (or set this folder as the repo root).
-4. Deploy → you get `https://<project>.pages.dev`.
+Deploy the **`site/`** folder as the root/output directory:
 
-**Option 2 — Wrangler CLI:**
 ```bash
 npm i -g wrangler
-wrangler pages deploy multi-ai-models-single-interface --project-name voice2text-waitlist
+wrangler pages deploy site --project-name voice2text
 ```
 
-> No build step, no framework — it's a plain static file, which is exactly what Cloudflare Pages serves best.
+Or connect the repo in the Cloudflare dashboard with **build command: none** and **root directory: `multi-ai-models-single-interface/site`**.
 
 ---
 
-## How the pieces fit
+## Editing the solutions / chart numbers
 
-```
-[ Cloudflare Pages ]            [ Supabase ]                 [ Resend ]
-  index.html (this)  ── POST ──►  Edge Functions  ── email ──►  confirmation
-  vote / comment / waitlist        + Postgres tables           to the user
-```
+Chart data lives in a single `data = {...}` object in [`assets/app.js`](assets/app.js) (price, speed, accuracy, rank, radar) — edit those arrays to retune the comparison. Solution copy lives in the `#solutions` section of `site/index.html`.
 
-- **Cloudflare Pages** → hosts this static page.
-- **Supabase** → Postgres tables (`waitlist`, `votes`, `comments`) + Edge Functions (the API).
-- **Resend** → sends the waitlist confirmation email.
-
-Backend setup, schema, and function code: see [`../waitingList-service/README.md`](../waitingList-service/README.md).
-
----
-
-## Editing the 4 solutions / chart numbers
-
-All chart data lives in one `data = {...}` object in the `<script>` of `index.html` (price, speed, accuracy, rank, radar). Edit those arrays to retune the comparison. Solution copy is in the `#solutions` section.
-
-> The scores are **indicative** to aid reasoning, not hard benchmarks — adjust as you gather real numbers and real waitlist feedback.
+> Scores are **indicative** to aid reasoning, not hard benchmarks — adjust as real numbers and waitlist feedback come in.
