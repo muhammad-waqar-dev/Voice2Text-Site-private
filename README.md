@@ -49,12 +49,16 @@ A **free** voice-to-text (speech recognition / ASR) app for **web + mobile**, bu
 | Architecture + multi-model orchestration design | ✅ Done | `core-concept/04,05,08` |
 | Model comparison (incl. 2026 frontier models) | ✅ Done | `core-concept/02` + `core-concept/models-comparison.html` |
 | Supported-languages list + routing | ✅ Done | `core-concept/09` |
+| **SEO** (meta, OG, Twitter, JSON-LD, sitemap, robots, og-image) | ✅ Done | `public-site/`, `assets/og-image.svg`, `core-concept/10` |
 | **Static site — multi-page** (nav + footer on every page) | ✅ Built (premium theme) | `multi-ai-models-single-interface/public-site/` |
 | Separate **waitlist** page + **privacy** page | ✅ Done | `public-site/waitlist.html`, `public-site/privacy.html` |
 | Searchable **country** dropdown + fixed native dropdowns | ✅ Done | waitlist form (`app.js` `COUNTRIES`) |
 | Logo, favicon, **36 mobile + 36 desktop** mockups (SVG, full app flow) | ✅ Done | `assets/mobile/`, `assets/web/` |
 | App-preview **slider/carousel** (Mobile/Desktop tabs) | ✅ Done | `app.js` `MOBILE_SHOTS`/`WEB_SHOTS` |
-| **Waitlist backend** (Supabase + Resend) | ✅ Scaffolded (needs your keys to go live) | `waitingList-service/` |
+| **Backend: waitlist + voting + comments** (Supabase + Resend) | ✅ Built — 3 Edge Functions (`join-waitlist`, `submit-feedback`, **`get-feedback`**) + schema (incl. `country`) + RLS | `waitingList-service/` |
+| Frontend ↔ backend wiring (live load, success cards, loading states) | ✅ Built (activates when CONFIG filled; demo-mode otherwise) | `assets/app.js` |
+| Form validation + **TDD tests** (email regex, required fields) | ✅ Done — `npm test` (7 passing) | `assets/validate.js`, `tests/` |
+| Mandatory fields (red asterisk + inline errors) | ✅ Done | waitlist + comment forms |
 | The actual **Voice2Text app** (web/mobile/backend) | ❌ Not started | — (next phase) |
 | Live Supabase wiring / deploy to Cloudflare Pages | ⏳ Pending your accounts | see §9 |
 
@@ -80,20 +84,26 @@ Voice2Text/
 │   ├── 06-sources-references.md      ← all research source links
 │   ├── 07-whisper-free-guide.md      ← free Whisper (3 no-card routes + code)
 │   ├── 08-multi-model-orchestration.md ← user-switchable models + auto-failover + shared-key fix + risks
-│   └── 09-supported-languages.md     ← 🌍 supported languages (Whisper 99 + CN dialects) + routing
+│   ├── 09-supported-languages.md     ← 🌍 supported languages (Whisper 99 + CN dialects) + routing
+│   └── 10-seo-analysis.md            ← SEO checklist + the <head> meta block + keyword notes
 │
 ├── multi-ai-models-single-interface/ ← 🌐 the STATIC SITE (deploy to Cloudflare Pages)
 │   ├── README.md                     ← deploy + config notes
+│   ├── package.json                  ← `npm test` (Node built-in test runner)
+│   ├── .env / .env.example           ← FRONTEND config (Supabase URL, anon key, fn URLs) — public-safe; .env git-ignored
+│   ├── tests/validate.test.js        ← TDD: email-regex + required-field tests (7 passing)
 │   ├── assets/                       ← shared by ALL pages (one source of truth)
-│   │   ├── styles.css                ← all CSS          app.js   ← all JS (charts, voting, dropdowns, gallery)
-│   │   ├── logo.svg  logo-mark.svg  favicon.svg
+│   │   ├── styles.css   app.js       ← all CSS / all JS (charts, voting, comments, dropdowns, gallery, forms)
+│   │   ├── validate.js               ← shared form validators (UMD) — used by app.js AND the tests
+│   │   ├── logo.svg  logo-mark.svg  favicon.svg  og-image.svg
 │   │   ├── mobile/                   ← 36 mobile mockups (mobile-1..36.svg)
 │   │   └── web/                      ← 36 desktop mockups (web-1..36.svg)
 │   ├── public-site/                  ← 🚪 PUBLIC PAGES (each standalone; nav + footer; use ../assets)
-│   │   ├── index.html                ← full landing page (all sections, the App-preview slider)
+│   │   ├── index.html                ← full landing page (all sections, the App-preview slider) + SEO meta + JSON-LD
 │   │   ├── hero / build / concept / problems / vote .html  ← individual section pages
-│   │   ├── waitlist.html             ← separate waitlist page (every "Join" → here; searchable Country dropdown)
-│   │   └── privacy.html              ← privacy policy page (linked in nav + footer)
+│   │   ├── waitlist.html             ← separate waitlist page (every "Join" → here; Country dropdown; SEO meta)
+│   │   ├── privacy.html              ← privacy policy page (linked in nav + footer)
+│   │   ├── sitemap.xml  robots.txt   ← SEO
 │   └── Solution/                     ← deep-dive section pages (use ../assets)
 │       └── sharedkey / solutions / charts / preview / features .html
 │
@@ -103,7 +113,7 @@ Voice2Text/
 │   ├── .gitignore
 │   └── supabase/
 │       ├── schema.sql                ← waitlist (email, country, lang, goal) / votes / comments + RLS
-│       └── functions/                ← join-waitlist + submit-feedback (Edge Functions, send Resend email)
+│       └── functions/                ← join-waitlist (+Resend email) · submit-feedback (vote/comment) · get-feedback (live data)
 │
 └── assests/Web Dashboard/            ← user-provided reference images (.jfif) [note: folder name is "assests"]
 ```
@@ -181,7 +191,9 @@ Final look after 3 iterations (history matters — don't regress):
 - **Site:** open `multi-ai-models-single-interface/public-site/index.html` in a browser. Works fully offline in **DEMO mode** (votes/comments/waitlist stored in `localStorage`). Multi-page: every page has a top **nav (logo→Home, Privacy, Join)** + **footer**.
 - **Pages:** `index` (full landing) · `hero/build/concept/problems/vote` (section pages) · `waitlist` (separate page — all "Join" buttons open it; has a **searchable Country dropdown**) · `privacy` · plus `Solution/` deep-dives (sharedkey, solutions, charts, preview, features).
 - **Mockups:** **36 mobile + 36 desktop** screens (onboarding → record → transcribe → edit/translate/export → features → settings) as SVG, shown in the "App preview" **slider/carousel** with side arrows + Mobile/Desktop tabs, rendered from `MOBILE_SHOTS`/`WEB_SHOTS` in `assets/app.js`.
-- **Backend:** `waitingList-service/` — schema (incl. `country`) + 2 Edge Functions + email; not yet connected (see §9).
+- **Forms:** waitlist (email **required** with red asterisk + inline validation, then a **success card**) and the comment form (comment **required**). All validation uses `assets/validate.js` (unit-tested).
+- **Backend:** `waitingList-service/` — schema (incl. `country`) + **3** Edge Functions (`join-waitlist` + Resend email, `submit-feedback`, `get-feedback`); the frontend pulls **live** vote counts + comments and shows success/loading states once `CONFIG` is filled (see §9). Until then it runs in demo mode.
+- **Tests:** `cd multi-ai-models-single-interface && npm test` (Node's built-in runner) — 7 tests covering the email regex + required-field validators.
 
 ---
 
@@ -193,9 +205,19 @@ Final look after 3 iterations (history matters — don't regress):
 1. Create a free **Supabase** project → run `waitingList-service/supabase/schema.sql`.
 2. Create a free **Resend** API key.
 3. `supabase secrets set RESEND_API_KEY=… FROM_EMAIL=… SERVICE_ROLE_KEY=…`
-4. `supabase functions deploy join-waitlist --no-verify-jwt` and `… submit-feedback --no-verify-jwt`.
-5. Fill the `CONFIG` block at the bottom of `public-site/index.html` (and `waitlist.html`) with your Supabase URL + anon key + function URLs → the site leaves demo mode automatically.
+4. Deploy all 3 functions: `supabase functions deploy join-waitlist --no-verify-jwt` (also `submit-feedback`, `get-feedback`).
+5. Fill the `CONFIG` block at the top of `assets/app.js` with `supabaseUrl`, `supabaseAnonKey`, `waitlistFn`, `feedbackFn`, **`feedbackGetFn`** → the site leaves demo mode and uses live data automatically. (Those values are documented in `multi-ai-models-single-interface/.env.example`.)
 6. Deploy `multi-ai-models-single-interface/` to **Cloudflare Pages** (no build step) — set the site root/entry to `public-site/index.html`. Full steps in `multi-ai-models-single-interface/README.md` + `waitingList-service/README.md`.
+
+**Run tests:** `cd multi-ai-models-single-interface && npm test` (needs Node 18+; uses the built-in test runner).
+
+### 🔑 Secrets / env files (two, split by trust)
+| File (git-ignored; `.example` is committed) | Holds | Where used |
+|---|---|---|
+| `multi-ai-models-single-interface/.env` | **Frontend, public-safe:** Supabase URL + **anon** key + the 3 function URLs | mirror into `CONFIG` in `assets/app.js` (static site doesn't read .env at runtime) |
+| `waitingList-service/.env` | **Server-only secrets:** Supabase **service-role** key, **Resend** API key, FROM_EMAIL | `supabase secrets set …` for the Edge Functions |
+
+> 🔒 **Never** put the service-role or Resend key in the frontend `.env` — only the anon key + URLs (those are designed to be public; RLS protects the data).
 
 ---
 

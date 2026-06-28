@@ -23,7 +23,7 @@ Deno.serve(async (req) => {
   try {
     const { email, preferred_solution, country, language, goal } = await req.json();
 
-    if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email))
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(email)))
       return json({ error: "invalid email" }, 400);
 
     const supabase = createClient(
@@ -67,7 +67,7 @@ Deno.serve(async (req) => {
       }).catch(() => {/* don't fail the signup if email fails */});
     }
 
-    return json({ ok: true });
+    return json({ ok: true, message: "You're on the waitlist" });
   } catch (e) {
     return json({ error: String(e) }, 500);
   }

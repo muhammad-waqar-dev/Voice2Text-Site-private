@@ -1,5 +1,11 @@
-const CONFIG = { supabaseUrl:"", supabaseAnonKey:"", waitlistFn:"", feedbackFn:"" };
+const CONFIG = { supabaseUrl:"", supabaseAnonKey:"", waitlistFn:"", feedbackFn:"", feedbackGetFn:"" };
 const DEMO = !CONFIG.waitlistFn;
+// shared validators (assets/validate.js); inline fallback so it never hard-fails if not loaded
+const V2T = (typeof window!=='undefined' && window.V2T) || {
+  isValidEmail:e=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(e||'').trim()),
+  validateWaitlist(v){var e=(v&&v.email||'').trim();var ok=this.isValidEmail(e);return {ok,errors:ok?{}:{email:e?'Enter a valid email address':'Email is required'}};},
+  validateComment(v){var t=(v&&v.comment||'').trim();return {ok:!!t,errors:t?{}:{comment:'Please write a comment'}};}
+};
 
 const SOL = ["① Free-Cloud","② CPU Self-Host","③ Hybrid ⭐","④ GPU"];
 const SHORT = ["① Free-Cloud","② CPU-Host","③ Hybrid⭐","④ GPU"];
@@ -143,9 +149,23 @@ function renderGallery(){
 function getLikes(){try{return JSON.parse(localStorage.v2t_likes)||[5,3,11,4]}catch(e){return [5,3,11,4]}}
 function setLikes(a){localStorage.v2t_likes=JSON.stringify(a)}
 function renderLikes(){const a=getLikes();a.forEach((n,i)=>{const el=document.getElementById('v'+i);if(el)el.textContent=n});renderLikesChart();}
-async function vote(i){
-  const a=getLikes();a[i]++;setLikes(a);renderLikes();toast('Thanks for voting! '+SOL[i]);
-  if(!DEMO){try{await fetch(CONFIG.feedbackFn,{method:'POST',headers:hdr(),body:JSON.stringify({type:'vote',solution:i})});}catch(e){}}
+function getVoted(){try{return JSON.parse(localStorage.v2t_voted||'{}')}catch(e){return {}}}
+function markVoted(i){const el=document.getElementById('v'+i);const card=el&&el.closest('.vote-card');const b=card&&card.querySelector('button');if(b){b.innerHTML='✓ Voted';b.disabled=true;b.classList.add('voted');}}
+function applyVotedState(){const v=getVoted();[0,1,2,3].forEach(i=>{if(v[i])markVoted(i);});}
+function applyCounts(counts){if(!Array.isArray(counts))return;const a=getLikes();counts.forEach(c=>{const s=+c.solution;if(s>=0&&s<4)a[s]=+c.likes;});setLikes(a);}
+async function vote(i, btn){
+  const voted=getVoted();
+  if(voted[i]){toast('You already voted for '+SOL[i]);return;}
+  if(DEMO){const a=getLikes();a[i]++;setLikes(a);voted[i]=1;localStorage.v2t_voted=JSON.stringify(voted);renderLikes();markVoted(i);toast('Thanks for voting! '+SOL[i]);return;}
+  setLoading(btn,true,'…');
+  try{
+    const r=await fetch(CONFIG.feedbackFn,{method:'POST',headers:hdr(),body:JSON.stringify({type:'vote',solution:i})});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok||d.error)throw 0;
+    if(Array.isArray(d.counts))applyCounts(d.counts); else {const a=getLikes();a[i]++;setLikes(a);}
+    voted[i]=1;localStorage.v2t_voted=JSON.stringify(voted);
+    renderLikes();markVoted(i);toast('Thanks for voting! '+SOL[i]);
+  }catch(e){setLoading(btn,false);toast('Vote failed — try again',1);}
 }
 
 /* ---------- comments slider ---------- */
@@ -192,14 +212,22 @@ function slide(dir){const s=document.getElementById('slider');if(!s)return;const
   if(t>max+1)t=0; else if(t<0)t=max; s.scrollTo({left:t,behavior:'smooth'});}
 function goSlide(i){const s=document.getElementById('slider');if(!s)return;s.scrollTo({left:i*cardStep(),behavior:'smooth'});}
 function escapeHtml(s){return (s||'').replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));}
-async function submitComment(){
+function resetCommentForm(){const t=document.getElementById('cmText');if(t)t.value='';const r=document.getElementById('cmRate');if(r)r.value='5';const rv=document.getElementById('rateVal');if(rv)rv.textContent='5';if(typeof paintStars==='function')paintStars(5);}
+async function submitComment(btn){
   const name=val('cmName'),sol=+val('cmSol'),rate=Math.max(1,Math.min(5,+val('cmRate')||5)),text=val('cmText').trim();
-  if(!text){toast('Please write a comment',1);return;}
-  const c=getComments();c.unshift({name,sol,rate,text});setComments(c);cmIdx=0;renderComments();
-  document.getElementById('cmText').value='';
-  document.getElementById('cmRate').value='5';document.getElementById('rateVal').textContent='5';paintStars(5);
-  toast('Comment posted — thank you!');
-  if(!DEMO){try{await fetch(CONFIG.feedbackFn,{method:'POST',headers:hdr(),body:JSON.stringify({type:'comment',name,solution:sol,rating:rate,comment:text})});}catch(e){}}
+  clearErrors(['cmText']);
+  const res=V2T.validateComment({comment:text,rating:rate});
+  if(!res.ok){const m=res.errors.comment||res.errors.rating;setFieldError('cmText',m);toast(m,1);return;}
+  const entry={name,sol,rate,text};
+  if(DEMO){const c=getComments();c.unshift(entry);setComments(c);cmIdx=0;renderComments();resetCommentForm();toast('Comment posted — thank you! 🎉');return;}
+  setLoading(btn,true,'Posting…');
+  try{
+    const r=await fetch(CONFIG.feedbackFn,{method:'POST',headers:hdr(),body:JSON.stringify({type:'comment',name,solution:sol,rating:rate,comment:text})});
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok||d.error)throw 0;
+    const c=getComments();c.unshift(entry);setComments(c);cmIdx=0;renderComments();
+    setLoading(btn,false);resetCommentForm();toast('Comment posted — thank you! 🎉');
+  }catch(e){setLoading(btn,false);toast('Could not post — try again',1);}
 }
 
 /* ---------- 5-star picker ---------- */
@@ -242,18 +270,48 @@ function initDropdowns(){
   });
 }
 
+/* ---------- form helpers (validation UI + loading state) ---------- */
+function setFieldError(id,msg){const el=document.getElementById(id);if(!el)return;const f=el.closest('.field')||el.parentElement;f.classList.toggle('error',!!msg);let e=f.querySelector('.field-err');if(msg){if(!e){e=document.createElement('div');e.className='field-err';f.appendChild(e);}e.textContent=msg;}else if(e){e.remove();}}
+function clearErrors(ids){(ids||[]).forEach(id=>setFieldError(id,''));}
+function setLoading(btn,on,txt){if(!btn)return;if(on){if(!btn.dataset.label)btn.dataset.label=btn.innerHTML;btn.innerHTML=txt||'…';btn.disabled=true;btn.style.opacity=.7;}else{if(btn.dataset.label)btn.innerHTML=btn.dataset.label;btn.disabled=false;btn.style.opacity='';}}
+
 /* ---------- waitlist ---------- */
-async function joinWaitlist(){
+async function joinWaitlist(btn){
   const email=val('wlEmail').trim();
-  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){toast('Enter a valid email',1);return;}
+  clearErrors(['wlEmail']);
+  const res=V2T.validateWaitlist({email});
+  if(!res.ok){setFieldError('wlEmail',res.errors.email);document.getElementById('wlEmail').focus();return;}
   const country=(document.getElementById('wlCountry')||{value:''}).value;
   const payload={email,preferred_solution:val('wlSol'),country,language:val('wlLang'),goal:val('wlGoal')};
-  if(DEMO){const w=JSON.parse(localStorage.v2t_waitlist||'[]');w.push(payload);localStorage.v2t_waitlist=JSON.stringify(w);
-    toast('You are on the list! (demo) ✅');document.getElementById('wlEmail').value='';return;}
+  if(DEMO){const w=JSON.parse(localStorage.v2t_waitlist||'[]');w.push(payload);localStorage.v2t_waitlist=JSON.stringify(w);waitlistSuccess(email);return;}
+  setLoading(btn,true,'Joining…');
   try{
     const r=await fetch(CONFIG.waitlistFn,{method:'POST',headers:hdr(),body:JSON.stringify(payload)});
-    if(!r.ok)throw 0;toast('You are on the list! Check your email ✅');document.getElementById('wlEmail').value='';
-  }catch(e){toast('Something went wrong — try again',1);}
+    const d=await r.json().catch(()=>({}));
+    if(!r.ok||d.error)throw 0;
+    waitlistSuccess(email);
+  }catch(e){setLoading(btn,false);toast('Something went wrong — try again',1);}
+}
+function waitlistSuccess(email){
+  const el=document.getElementById('wlEmail'), card=el&&el.closest('.formcard');
+  if(card)card.innerHTML=`<div class="success-card"><div class="success-ic">✓</div>
+    <h3>You're on the list!</h3>
+    <p>We sent a confirmation to <b>${escapeHtml(email)}</b>. We'll email you the moment Voice2Text is live.</p>
+    <a class="btn" href="index.html" style="justify-content:center">Back to home</a></div>`;
+  toast('You are on the list! ✅');
+}
+
+/* ---------- live feed (pull real votes + comments when configured) ---------- */
+async function loadFeedback(){
+  if(DEMO||!CONFIG.feedbackGetFn)return;
+  try{
+    const r=await fetch(CONFIG.feedbackGetFn,{headers:hdr()});
+    const d=await r.json().catch(()=>({}));
+    if(Array.isArray(d.counts))applyCounts(d.counts);
+    if(Array.isArray(d.comments)&&d.comments.length)setComments(d.comments.map(c=>({name:c.name,sol:c.solution,rate:c.rating,text:c.comment})));
+    if(document.getElementById('voteRow'))renderLikes();
+    if(document.getElementById('slider'))renderComments();
+  }catch(e){}
 }
 function hdr(){return {'Content-Type':'application/json','Authorization':'Bearer '+CONFIG.supabaseAnonKey,'apikey':CONFIG.supabaseAnonKey};}
 function val(id){return document.getElementById(id).value;}
@@ -273,8 +331,9 @@ function initStats(){document.querySelectorAll('.statnum').forEach(countUp);}
 /* ---------- init ---------- */
 window.addEventListener('DOMContentLoaded',()=>{
   if(document.getElementById('cPrice')) buildCharts();        // charts page / full page
-  if(document.getElementById('voteRow')) renderLikes();       // vote counts
+  if(document.getElementById('voteRow')){ renderLikes(); applyVotedState(); }  // vote counts + voted state
   if(document.getElementById('slider')){ renderComments(); setInterval(()=>slide(1),7000); }
+  if(document.getElementById('voteRow')||document.getElementById('slider')) loadFeedback();  // pull live data if configured
   if(document.getElementById('galM')||document.getElementById('galW')) renderGallery();
   if(document.getElementById('starpick')) initStars();
   if(document.querySelector('[data-dd]')) initDropdowns();    // custom searchable dropdowns

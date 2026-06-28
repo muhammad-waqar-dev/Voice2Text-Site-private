@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://voice2text.app/sitemap.xml

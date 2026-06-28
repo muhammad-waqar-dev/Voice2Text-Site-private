@@ -43,6 +43,20 @@ coverage/
 *.tsbuildinfo
 .eslintcache
 
+# ---------- Test runner output (node --test) ----------
+.nyc_output/
+coverage/
+test-results/
+junit*.xml
+
+# ---------- Supabase / Edge Functions (Deno) ----------
+.branches/
+.temp/
+supabase/.temp/
+supabase/.branches/
+**/.deno/
+deno.lock
+
 # ==========================================================================
 # React Native (native side)
 # ==========================================================================

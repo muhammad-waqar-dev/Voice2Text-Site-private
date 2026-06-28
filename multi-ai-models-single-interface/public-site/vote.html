@@ -24,10 +24,10 @@
   <h2>Which solution should we build first?</h2>
   <p class="lead">Tap to vote for the solution that's <b>cheaper, faster, or best fits your needs</b>. The user-likes chart above updates live.</p>
   <div class="vote-row" id="voteRow">
-    <div class="vote-card"><div class="lbl">① Free-Cloud</div><div class="count" id="v0">0</div><button class="btn vote-btn" onclick="vote(0)">👍 Vote</button></div>
-    <div class="vote-card"><div class="lbl">② CPU Self-Host</div><div class="count" id="v1">0</div><button class="btn vote-btn" onclick="vote(1)">👍 Vote</button></div>
-    <div class="vote-card"><div class="lbl">③ Hybrid ⭐</div><div class="count" id="v2">0</div><button class="btn vote-btn" onclick="vote(2)">👍 Vote</button></div>
-    <div class="vote-card"><div class="lbl">④ GPU</div><div class="count" id="v3">0</div><button class="btn vote-btn" onclick="vote(3)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">① Free-Cloud</div><div class="count" id="v0">0</div><button class="btn vote-btn" onclick="vote(0, this)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">② CPU Self-Host</div><div class="count" id="v1">0</div><button class="btn vote-btn" onclick="vote(1, this)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">③ Hybrid ⭐</div><div class="count" id="v2">0</div><button class="btn vote-btn" onclick="vote(2, this)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">④ GPU</div><div class="count" id="v3">0</div><button class="btn vote-btn" onclick="vote(3, this)">👍 Vote</button></div>
   </div>
 
   <h3 style="margin:36px 0 6px;font-size:22px">What users are saying</h3>
@@ -49,9 +49,9 @@
       <div class="starpick" id="starpick" role="radiogroup" aria-label="Rating out of 5 stars">
         <span data-v="1" role="radio" aria-label="1 star">★</span><span data-v="2" role="radio" aria-label="2 stars">★</span><span data-v="3" role="radio" aria-label="3 stars">★</span><span data-v="4" role="radio" aria-label="4 stars">★</span><span data-v="5" role="radio" aria-label="5 stars">★</span>
       </div><input type="hidden" id="cmRate" value="5" /></div>
-    <div class="field"><label>Comment — what's better / cheaper / what you need</label>
+    <div class="field"><label>Comment — what's better / cheaper / what you need <span class="req">*</span></label>
       <textarea id="cmText" rows="3" placeholder="e.g. Hybrid feels right — private but still fast for Japanese."></textarea></div>
-    <button class="btn" onclick="submitComment()">Post comment</button>
+    <button class="btn" onclick="submitComment(this)">Post comment</button>
     <p class="note" style="margin-top:10px">Demo mode stores locally. Once the <code>waitingList-service</code> (Supabase) endpoint is configured, it posts to the backend.</p>
     </div>
     <div class="rate-art"><span class="rate-glow"></span><img src="../assets/mobile/mobile-3.svg" alt="Voice2Text app — transcript screen" /></div>
@@ -63,6 +63,7 @@
   <p class="note"><a href="index.html">Home</a> · <a href="waitlist.html">Waitlist</a> · <a href="privacy.html">Privacy</a></p>
 </div></footer>
 <div class="toast" id="toast"></div>
+<script src="../assets/validate.js"></script>
 <script src="../assets/app.js"></script>
 </body>
 </html>

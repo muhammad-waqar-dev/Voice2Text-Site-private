@@ -10,7 +10,13 @@
       "Bash(ls *.html)",
       "Bash(ls public-site/)",
       "Bash(grep -nE '\\\\.waitband \\(input|select\\)|input,select,textarea\\\\{' assets/styles.css)",
-      "Bash(node -e 'const c=require\\(\"fs\"\\).readFileSync\\(\"assets/styles.css\",\"utf8\"\\); *)"
+      "Bash(node -e 'const c=require\\(\"fs\"\\).readFileSync\\(\"assets/styles.css\",\"utf8\"\\); *)",
+      "Bash(python -c \"import xml.dom.minidom as m; m.parse\\('multi-ai-models-single-interface/public-site/sitemap.xml'\\); print\\('sitemap.xml OK'\\)\")",
+      "Bash(python -c \"import xml.dom.minidom as m; m.parse\\('multi-ai-models-single-interface/assets/og-image.svg'\\); print\\('og-image.svg OK'\\)\")",
+      "Bash(node --test)",
+      "Bash(node -e 'new Function\\(require\\(\"fs\"\\).readFileSync\\(\"assets/app.js\",\"utf8\"\\)\\);console.log\\(\"app.js parses OK\"\\)')",
+      "Bash(node -e 'const j=require\\(\"fs\"\\).readFileSync\\(\"assets/app.js\",\"utf8\"\\);[\"function setLoading\",\"function setFieldError\",\"function waitlistSuccess\",\"function loadFeedback\",\"function applyVotedState\",\"function applyCounts\",\"feedbackGetFn\"].forEach\\(s=>console.log\\(\\(j.includes\\(s\\)?\"ok \":\"MISS \"\\)+s\\)\\)')",
+      "Bash(node \"C:/Users/MUHAMM~1/AppData/Local/Temp/claude/d--Aciano-Waqar-My-Learning-Projects-React-Native-APPS-Voice2Text/4e5396bf-98c1-48d7-b392-44fe58e0a26c/scratchpad/wire.js\")"
     ]
   }
 }

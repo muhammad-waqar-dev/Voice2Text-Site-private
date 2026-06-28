@@ -24,8 +24,9 @@ waitingList-service/
 └── supabase/
     ├── schema.sql                      # tables, view, RLS policies
     └── functions/
-        ├── join-waitlist/index.ts      # POST email → insert + Resend email
-        └── submit-feedback/index.ts    # POST vote OR comment → insert
+        ├── join-waitlist/index.ts      # POST email → upsert + Resend email
+        ├── submit-feedback/index.ts    # POST vote OR comment → insert
+        └── get-feedback/index.ts       # GET/POST → vote counts + approved comments
 ```
 
 ---
@@ -65,6 +66,7 @@ supabase secrets set \
 ```bash
 supabase functions deploy join-waitlist   --no-verify-jwt
 supabase functions deploy submit-feedback --no-verify-jwt
+supabase functions deploy get-feedback    --no-verify-jwt
 ```
 `--no-verify-jwt` lets the public page call them with just the anon key (the functions do their own validation).
 
@@ -75,7 +77,8 @@ const CONFIG = {
   supabaseUrl:     "https://<ref>.supabase.co",
   supabaseAnonKey: "<anon-key>",
   waitlistFn:      "https://<ref>.supabase.co/functions/v1/join-waitlist",
-  feedbackFn:      "https://<ref>.supabase.co/functions/v1/submit-feedback"
+  feedbackFn:      "https://<ref>.supabase.co/functions/v1/submit-feedback",
+  feedbackGetFn:   "https://<ref>.supabase.co/functions/v1/get-feedback"
 };
 ```
 The page automatically leaves demo mode once `waitlistFn` is set.
@@ -84,21 +87,49 @@ The page automatically leaves demo mode once `waitlistFn` is set.
 
 ## API contract
 
+All three functions return CORS headers (`Access-Control-Allow-Origin: *`, allowed headers
+`authorization, x-client-info, apikey, content-type`) and handle an `OPTIONS` preflight.
+Errors return `{ "error": "<message>" }` with a 4xx/5xx status.
+
 ### `POST /functions/v1/join-waitlist`
+Validates the email (`^[^\s@]+@[^\s@]+\.[^\s@]+$`) and **upserts** on `email` with all fields.
+Then sends a Resend confirmation email (best-effort — signup still succeeds if email fails).
 ```json
-{ "email": "you@example.com", "preferred_solution": "hybrid", "language": "Japanese", "goal": "Best balance" }
+{ "email": "you@example.com", "preferred_solution": "hybrid", "country": "Japan", "language": "Japanese", "goal": "balance" }
 ```
-→ `{ "ok": true }` (also upserts the row and sends a Resend email)
+→ `{ "ok": true, "message": "You're on the waitlist" }`
+(invalid/empty email → `400 { "error": "invalid email" }`)
+
+**Stored in `waitlist`:** `email`, `preferred_solution`, `country`, `language`, `goal`, `user_agent` (from the request header). `source` defaults to `landing`, `confirmed` to `false`.
 
 ### `POST /functions/v1/submit-feedback`
+Two payload types. Both writes use the service role (bypassing RLS).
+
+**Vote** — inserts one row into `votes` with a hashed IP `voter_hash`, then returns the live tally:
 ```json
 { "type": "vote", "solution": 2 }
 ```
 → `{ "ok": true, "counts": [{ "solution": 2, "likes": 12 }, ...] }`
+(`solution` must be `0..3`, else `400 { "error": "bad solution" }`)
+
+**Comment** — clamps `rating` to `1..5`, requires a non-empty `comment`, inserts into `comments`:
 ```json
-{ "type": "comment", "name": "Wei", "solution": 2, "rating": 9, "comment": "Hybrid is perfect." }
+{ "type": "comment", "name": "Wei", "solution": 2, "rating": 5, "comment": "Hybrid is perfect." }
 ```
 → `{ "ok": true }`
+(empty comment → `400 { "error": "empty comment" }`)
+
+### `GET /functions/v1/get-feedback`  (also accepts `POST`)
+Read-only feed for the page — no body needed. Vote tallies from `vote_counts` plus the latest
+**approved** comments (newest first, limit 50).
+→
+```json
+{
+  "ok": true,
+  "counts":   [{ "solution": 0, "likes": 3 }, { "solution": 2, "likes": 12 }],
+  "comments": [{ "name": "Wei", "solution": 2, "rating": 5, "comment": "Hybrid is perfect.", "created_at": "2026-06-28T10:00:00Z" }]
+}
+```
 
 ---
 

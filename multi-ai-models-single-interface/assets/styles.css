@@ -258,6 +258,21 @@
   .starpick span.on{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
   .starpick span:hover{transform:scale(1.18)}
   .note{font-size:12.5px;color:var(--gray2)}
+  /* required-field asterisk + inline validation errors */
+  .req{color:#ff5c79;font-weight:700;margin-left:2px}
+  .field.error input,.field.error textarea,.field.error select{border-color:#ff5c79;box-shadow:0 0 0 3px rgba(255,92,121,.18)}
+  .field-err{color:#ff5c79;font-size:12.5px;margin-top:2px;font-weight:600}
+  .waitband .field-err{color:#ff8aa0}
+  /* voted button + form success card */
+  .btn.voted{background:#10261b;color:#4ade80;box-shadow:none;cursor:default}
+  .btn.voted:hover{transform:none}
+  .success-card{text-align:center;padding:8px 4px}
+  .success-card .success-ic{width:64px;height:64px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;
+       font-size:30px;color:#fff;background:var(--grad);box-shadow:0 10px 28px rgba(124,92,255,.4)}
+  .success-card h3{font-size:22px;margin-bottom:8px}
+  .waitband .success-card h3{color:#fff}
+  .success-card p{color:var(--gray);margin:0 0 18px}
+  .waitband .success-card p{color:#bdbacf}
 
   /* WAITLIST (dark band) */
   .waitsec{background:var(--dark);position:relative;overflow:hidden}

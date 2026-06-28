@@ -4,10 +4,31 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Voice2Text — Many AI models, one interface | Free open-source speech-to-text</title>
-<meta name="description" content="A free, open-source voice-to-text app. Pick any AI model — Chinese, Japanese, Whisper — with automatic orchestration. Web + mobile, Python backend. Join the waitlist." />
+<meta name="description" content="Voice2Text is a free, open-source speech-to-text app. Transcribe voice in 99+ languages — Chinese, Japanese, English — picking any AI model (incl. Whisper) behind one interface with automatic failover. Join the waitlist." />
+<meta name="keywords" content="voice to text, speech to text, transcription, Whisper, Chinese, Japanese, open source, free, ASR" />
+<link rel="canonical" href="https://voice2text.app/index.html" />
+<meta name="theme-color" content="#0b0a14" />
+<meta name="robots" content="index, follow" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Voice2Text" />
+<meta property="og:title" content="Voice2Text — Free, open-source speech to text in 99+ languages" />
+<meta property="og:description" content="Transcribe voice in 99+ languages with any AI model — Chinese, Japanese, Whisper — behind one clean interface. Free, open-source, with automatic model failover." />
+<meta property="og:url" content="https://voice2text.app/index.html" />
+<meta property="og:image" content="https://voice2text.app/og-image.svg" />
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Voice2Text — Free, open-source speech to text in 99+ languages" />
+<meta name="twitter:description" content="Transcribe voice in 99+ languages with any AI model — Chinese, Japanese, Whisper — behind one interface. Free and open-source." />
+<meta name="twitter:image" content="https://voice2text.app/og-image.svg" />
 <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
-<!-- Charts are hand-rolled inline SVG — zero dependencies, fully offline. -->
 <link rel="stylesheet" href="../assets/styles.css" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+  {"@type":"SoftwareApplication","name":"Voice2Text","description":"A free, open-source speech-to-text app that transcribes voice in 99+ languages, letting you pick any AI model (including Whisper) behind one interface with automatic failover.","applicationCategory":"MultimediaApplication","operatingSystem":"Web, iOS, Android","url":"https://voice2text.app/","image":"https://voice2text.app/og-image.svg","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+  {"@type":"WebSite","name":"Voice2Text","url":"https://voice2text.app/","description":"Free, open-source voice-to-text in 99+ languages, powered by multiple AI models behind one interface."}
+]}
+</script>
 </head>
 <body>
 
@@ -230,10 +251,10 @@
   <h2>Which solution should we build first?</h2>
   <p class="lead">Tap to vote for the solution that's <b>cheaper, faster, or best fits your needs</b>. The user-likes chart above updates live.</p>
   <div class="vote-row" id="voteRow">
-    <div class="vote-card"><div class="lbl">① Free-Cloud</div><div class="count" id="v0">0</div><button class="btn vote-btn" onclick="vote(0)">👍 Vote</button></div>
-    <div class="vote-card"><div class="lbl">② CPU Self-Host</div><div class="count" id="v1">0</div><button class="btn vote-btn" onclick="vote(1)">👍 Vote</button></div>
-    <div class="vote-card"><div class="lbl">③ Hybrid ⭐</div><div class="count" id="v2">0</div><button class="btn vote-btn" onclick="vote(2)">👍 Vote</button></div>
-    <div class="vote-card"><div class="lbl">④ GPU</div><div class="count" id="v3">0</div><button class="btn vote-btn" onclick="vote(3)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">① Free-Cloud</div><div class="count" id="v0">0</div><button class="btn vote-btn" onclick="vote(0, this)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">② CPU Self-Host</div><div class="count" id="v1">0</div><button class="btn vote-btn" onclick="vote(1, this)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">③ Hybrid ⭐</div><div class="count" id="v2">0</div><button class="btn vote-btn" onclick="vote(2, this)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">④ GPU</div><div class="count" id="v3">0</div><button class="btn vote-btn" onclick="vote(3, this)">👍 Vote</button></div>
   </div>
 
   <h3 style="margin:36px 0 6px;font-size:22px">What users are saying</h3>
@@ -255,9 +276,9 @@
       <div class="starpick" id="starpick" role="radiogroup" aria-label="Rating out of 5 stars">
         <span data-v="1" role="radio" aria-label="1 star">★</span><span data-v="2" role="radio" aria-label="2 stars">★</span><span data-v="3" role="radio" aria-label="3 stars">★</span><span data-v="4" role="radio" aria-label="4 stars">★</span><span data-v="5" role="radio" aria-label="5 stars">★</span>
       </div><input type="hidden" id="cmRate" value="5" /></div>
-    <div class="field"><label>Comment — what's better / cheaper / what you need</label>
+    <div class="field"><label>Comment — what's better / cheaper / what you need <span class="req">*</span></label>
       <textarea id="cmText" rows="3" placeholder="e.g. Hybrid feels right — private but still fast for Japanese."></textarea></div>
-    <button class="btn" onclick="submitComment()">Post comment</button>
+    <button class="btn" onclick="submitComment(this)">Post comment</button>
     <p class="note" style="margin-top:10px">Demo mode stores locally. Once the <code>waitingList-service</code> (Supabase) endpoint is configured, it posts to the backend.</p>
     </div>
     <div class="rate-art"><span class="rate-glow"></span><img src="../assets/mobile/mobile-3.svg" alt="Voice2Text app — transcript screen" /></div>
@@ -273,13 +294,13 @@
     <h2>Join the waitlist</h2>
     <p class="lead">Tell us which solution you'd pay for and what result you need. We'll email you when the Voice2Text app is live.</p>
     <div class="formcard">
-      <div class="field"><label>Email *</label><input id="wlEmail" type="email" placeholder="you@example.com" required /></div>
+      <div class="field"><label>Email <span class="req">*</span></label><input id="wlEmail" type="email" placeholder="you@example.com" required /></div>
       <div class="field"><label>Preferred solution</label>
         <select id="wlSol"><option value="cheapest">① Cheapest ($5–$20)</option><option value="cpu">② Budget / Private</option><option value="hybrid" selected>③ Hybrid (recommended)</option><option value="gpu">④ Fastest / Scale</option><option value="unsure">Not sure yet</option></select></div>
       <div class="field"><label>Main language you need</label><input id="wlLang" placeholder="e.g. Chinese, Japanese, Urdu, English…" /></div>
       <div class="field"><label>What result matters most?</label>
         <select id="wlGoal"><option>Cheapest possible</option><option>Fastest / real-time</option><option>Most accurate</option><option>Most private (offline)</option><option>Best balance</option></select></div>
-      <button class="btn" style="width:100%;justify-content:center" onclick="joinWaitlist()">🚀 Join the waitlist</button>
+      <button class="btn" style="width:100%;justify-content:center" onclick="joinWaitlist(this)">🚀 Join the waitlist</button>
       <p class="note" style="margin-top:10px;text-align:center">No spam. One confirmation email. Leave any time.</p>
     </div>
   </div></div>
@@ -294,6 +315,7 @@
 
 <div class="toast" id="toast"></div>
 
+<script src="../assets/validate.js"></script>
 <script src="../assets/app.js"></script>
 </body>
 </html>

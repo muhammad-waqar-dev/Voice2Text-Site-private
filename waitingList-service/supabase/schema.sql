@@ -26,7 +26,9 @@ create table if not exists public.votes (
   created_at  timestamptz not null default now()
 );
 
-create or replace view public.vote_counts as
+-- security_invoker so the view honors the caller's RLS (anon read policy below)
+create or replace view public.vote_counts
+  with (security_invoker = true) as
   select solution, count(*)::int as likes
   from public.votes group by solution;
 
@@ -54,10 +56,15 @@ alter table public.comments  enable row level security;
 -- Public can READ approved comments (for the slider) ...
 drop policy if exists "read approved comments" on public.comments;
 create policy "read approved comments" on public.comments
-  for select using (approved = true);
+  for select to anon, authenticated using (approved = true);
 
--- ... and READ vote aggregates is via the view (security_invoker off by default).
+-- ... and READ raw votes so the vote_counts view (security_invoker) aggregates for anon.
+drop policy if exists "read votes" on public.votes;
+create policy "read votes" on public.votes
+  for select to anon, authenticated using (true);
+
 -- No anon INSERT policies on purpose → inserts happen in Edge Functions (service role bypasses RLS).
+-- waitlist has no anon policies at all → not readable/writable by the public.
 
 -- Helpful indexes
 create index if not exists idx_comments_created on public.comments (created_at desc);

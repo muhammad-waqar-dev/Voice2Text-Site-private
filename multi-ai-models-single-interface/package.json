@@ -1,0 +1,9 @@
+{
+  "name": "voice2text-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Voice2Text — marketing + waitlist static site (zero runtime deps). Tests use Node's built-in runner.",
+  "scripts": {
+    "test": "node --test"
+  }
+}
