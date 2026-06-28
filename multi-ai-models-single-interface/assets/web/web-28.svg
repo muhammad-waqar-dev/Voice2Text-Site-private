@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Search">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/app</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+
+  <!-- Top bar -->
+  <circle cx="32" cy="72" r="11" fill="url(#g)"/><text x="32" y="76" font-size="11" fill="#f4f3fa" text-anchor="middle">V</text>
+  <text x="52" y="76" font-size="13" fill="#f4f3fa" font-weight="600">Voice2Text</text>
+  <text x="500" y="76" font-size="11" fill="#9b98ad">🕘 History</text>
+  <circle cx="606" cy="72" r="13" fill="#1a1825" stroke="#2c2940"/><text x="606" y="76" font-size="10" fill="#b794ff" text-anchor="middle">MW</text>
+  <line x1="10" y1="92" x2="630" y2="92" stroke="#252333"/>
+
+  <!-- Big search field -->
+  <rect x="24" y="106" width="592" height="42" rx="12" fill="#16151f" stroke="#7c5cff"/>
+  <text x="42" y="132" font-size="14" fill="#b794ff">🔍</text>
+  <text x="66" y="132" font-size="13" fill="#f4f3fa">quarterly results</text>
+  <rect x="560" y="116" width="44" height="22" rx="8" fill="url(#g)"/>
+  <text x="582" y="131" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="600">Go</text>
+
+  <text x="24" y="166" font-size="10.5" fill="#7c788f">12 results</text>
+
+  <!-- Result cards -->
+  <g>
+    <rect x="24" y="176" width="592" height="50" rx="10" fill="#16151f" stroke="#252333"/>
+    <text x="40" y="198" font-size="12.5" fill="#f4f3fa" font-weight="600">Q2 Board Meeting</text>
+    <text x="40" y="216" font-size="10.5" fill="#9b98ad">…review of the <tspan fill="#b794ff" font-weight="600">quarterly</tspan> results showed strong revenue growth…</text>
+    <text x="600" y="195" font-size="9.5" fill="#7c788f" text-anchor="end">Jun 24 · GPT-4o</text>
+
+    <rect x="24" y="232" width="592" height="50" rx="10" fill="#16151f" stroke="#252333"/>
+    <text x="40" y="254" font-size="12.5" fill="#f4f3fa" font-weight="600">Finance Sync</text>
+    <text x="40" y="272" font-size="10.5" fill="#9b98ad">…the <tspan fill="#b794ff" font-weight="600">quarterly</tspan> results will be published after the audit closes…</text>
+    <text x="600" y="251" font-size="9.5" fill="#7c788f" text-anchor="end">Jun 20 · Whisper</text>
+
+    <rect x="24" y="288" width="592" height="50" rx="10" fill="#16151f" stroke="#252333"/>
+    <text x="40" y="310" font-size="12.5" fill="#f4f3fa" font-weight="600">Investor Call</text>
+    <text x="40" y="328" font-size="10.5" fill="#9b98ad">…compared to last <tspan fill="#b794ff" font-weight="600">quarterly</tspan> results, margins improved by four points…</text>
+    <text x="600" y="307" font-size="9.5" fill="#7c788f" text-anchor="end">Jun 17 · Gemini</text>
+
+    <rect x="24" y="344" width="592" height="50" rx="10" fill="#16151f" stroke="#252333"/>
+    <text x="40" y="366" font-size="12.5" fill="#f4f3fa" font-weight="600">Planning Workshop</text>
+    <text x="40" y="384" font-size="10.5" fill="#9b98ad">…align the roadmap with our <tspan fill="#b794ff" font-weight="600">quarterly</tspan> results and targets…</text>
+    <text x="600" y="363" font-size="9.5" fill="#7c788f" text-anchor="end">Jun 12 · Whisper</text>
+  </g>
+</svg>

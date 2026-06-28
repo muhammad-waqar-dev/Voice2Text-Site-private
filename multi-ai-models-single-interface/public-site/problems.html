@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — Real-world problems</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+<link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="index.html" aria-label="Home"><img class="logo" src="../assets/logo.svg" alt="Voice2Text" /></a>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <a href="index.html#solutions">Solutions</a>
+    <a href="index.html#preview">App preview</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="waitlist.html" class="btn join">🚀 Join <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div></nav>
+
+<section id="problems"><div class="wrap reveal">
+  <div class="eyebrow">Why this is hard — in plain language</div>
+  <h2>Real-world problems for end users</h2>
+  <p class="lead">What actually goes wrong for the person using the app — and what each problem really means.</p>
+  <div class="grid g3" style="margin-top:30px">
+    <div class="card"><div class="ico">🚫</div><h3>"Quota exceeded"</h3><p><b>Definition:</b> a free model allows only N requests/day. <b>Problem:</b> at request N+1 everyone is blocked and the transcript just fails.</p></div>
+    <div class="card"><div class="ico">💥</div><h3>"Model is down"</h3><p><b>Definition:</b> a provider has an outage. <b>Problem:</b> the whole app feels broken though only one model failed.</p></div>
+    <div class="card"><div class="ico">🌐</div><h3>"My language isn't supported"</h3><p><b>Definition:</b> a model covers only some languages. <b>Problem:</b> a Cantonese or Japanese user gets garbage from an English-only model.</p></div>
+    <div class="card"><div class="ico">🐢</div><h3>"It's so slow"</h3><p><b>Definition:</b> big models on weak hardware. <b>Problem:</b> users wait 30s for a 10s clip and give up.</p></div>
+    <div class="card"><div class="ico">🔓</div><h3>"Where did my audio go?"</h3><p><b>Definition:</b> cloud models send audio off-device. <b>Problem:</b> sensitive voice notes leave the device — a privacy issue.</p></div>
+    <div class="card"><div class="ico">💸</div><h3>"Why is it suddenly paid?"</h3><p><b>Definition:</b> free credits run out. <b>Problem:</b> a free app starts demanding a card, breaking trust.</p></div>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <div class="brand"><img src="../assets/logo-mark.svg" alt="" /><b>Voice<span class="grad">2</span>Text</b></div>
+  <p>Many AI models, one interface — free, open-source voice-to-text.</p>
+  <p class="note"><a href="index.html">Home</a> · <a href="waitlist.html">Waitlist</a> · <a href="privacy.html">Privacy</a></p>
+</div></footer>
+<div class="toast" id="toast"></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

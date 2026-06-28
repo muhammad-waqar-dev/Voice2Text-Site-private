@@ -1,0 +1,26 @@
+# ============================================================================
+# waitingList-service — never commit secrets or build artifacts
+# ============================================================================
+
+# Secrets (REAL keys) — keep .env.example committed, .env ignored
+.env
+.env.*
+!.env.example
+
+# Supabase CLI
+.branches/
+.temp/
+supabase/.temp/
+**/.env
+
+# Node / Deno tooling
+node_modules/
+npm-debug.log*
+deno.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

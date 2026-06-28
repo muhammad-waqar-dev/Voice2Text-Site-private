@@ -1,0 +1,143 @@
+# ==========================================================================
+# Voice2Text — .gitignore  (covers Node/React, React Native, Flutter, Python, Java)
+# ==========================================================================
+
+# ---------- OS / Editor ----------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.iml
+
+# ---------- Secrets / env (NEVER commit API keys, e.g. Groq/HF tokens) ----------
+.env
+.env.*
+!.env.example
+*.local
+secrets.*
+*.pem
+*.key
+serviceAccount*.json
+google-credentials*.json
+
+# ==========================================================================
+# Node.js / React (web) / React Native (JS side)
+# ==========================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+dist/
+build/
+.next/
+out/
+coverage/
+.cache/
+*.tsbuildinfo
+.eslintcache
+
+# ==========================================================================
+# React Native (native side)
+# ==========================================================================
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+*.keystore
+!debug.keystore
+# iOS
+ios/Pods/
+ios/build/
+ios/*.xcworkspace/xcuserdata/
+*.hmap
+*.ipa
+# Metro / Expo
+.expo/
+.expo-shared/
+*.jsbundle
+
+# ==========================================================================
+# Flutter / Dart (mobile Option A)
+# ==========================================================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+**/doc/api/
+flutter_*.png
+*.g.dart
+build/
+.fvm/
+
+# ==========================================================================
+# Python (backend Option A)
+# ==========================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+instance/
+.ipynb_checkpoints/
+
+# ==========================================================================
+# Java / Spring Boot (backend Option B)
+# ==========================================================================
+target/
+*.class
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+.gradle/
+!gradlew
+hs_err_pid*
+
+# ==========================================================================
+# AI / ML model artifacts  (DO NOT commit large model weights to git)
+# ==========================================================================
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+*.ggml
+*.safetensors
+models/
+model_cache/
+*.mlmodel
+*.tflite
+whisper-*/
+vosk-model-*/
+.huggingface/
+~/.cache/huggingface/
+
+# ---------- Media / temp test audio (keep small samples in samples/ if needed) ----------
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+!samples/*.wav
+tmp/
+temp/
+uploads/

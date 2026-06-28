@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Settings">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT: keep within x 22..278, y 60..575 -->
+
+  <text x="22" y="84" font-size="22" font-weight="700" fill="#f4f3fa">Settings</text>
+
+  <!-- Row: Account -->
+  <rect x="22" y="98" width="256" height="46" rx="12" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="32" y="108" width="28" height="28" rx="8" fill="url(#g)"/>
+  <text x="46" y="128" font-size="13" text-anchor="middle">👤</text>
+  <text x="70" y="126" font-size="12.5" font-weight="600" fill="#f4f3fa">Account</text>
+  <text x="264" y="127" font-size="15" fill="#7c788f" text-anchor="end">›</text>
+
+  <!-- Row: Language -->
+  <rect x="22" y="150" width="256" height="46" rx="12" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="32" y="160" width="28" height="28" rx="8" fill="url(#g)"/>
+  <text x="46" y="180" font-size="13" text-anchor="middle">🌐</text>
+  <text x="70" y="178" font-size="12.5" font-weight="600" fill="#f4f3fa">Language</text>
+  <text x="264" y="179" font-size="15" fill="#7c788f" text-anchor="end">›</text>
+
+  <!-- Row: Models -->
+  <rect x="22" y="202" width="256" height="46" rx="12" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="32" y="212" width="28" height="28" rx="8" fill="url(#g)"/>
+  <text x="46" y="232" font-size="13" text-anchor="middle">🧠</text>
+  <text x="70" y="230" font-size="12.5" font-weight="600" fill="#f4f3fa">Models</text>
+  <text x="264" y="231" font-size="15" fill="#7c788f" text-anchor="end">›</text>
+
+  <!-- Row: Offline mode (toggle ON) -->
+  <rect x="22" y="254" width="256" height="46" rx="12" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="32" y="264" width="28" height="28" rx="8" fill="url(#g)"/>
+  <text x="46" y="284" font-size="13" text-anchor="middle">📡</text>
+  <text x="70" y="282" font-size="12.5" font-weight="600" fill="#f4f3fa">Offline mode</text>
+  <rect x="226" y="266" width="40" height="22" rx="11" fill="url(#g)"/>
+  <circle cx="255" cy="277" r="8" fill="#ffffff"/>
+
+  <!-- Row: Appearance -->
+  <rect x="22" y="306" width="256" height="46" rx="12" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="32" y="316" width="28" height="28" rx="8" fill="url(#g)"/>
+  <text x="46" y="336" font-size="13" text-anchor="middle">🎨</text>
+  <text x="70" y="334" font-size="12.5" font-weight="600" fill="#f4f3fa">Appearance</text>
+  <text x="264" y="335" font-size="15" fill="#7c788f" text-anchor="end">›</text>
+
+  <!-- Row: Privacy & data -->
+  <rect x="22" y="358" width="256" height="46" rx="12" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="32" y="368" width="28" height="28" rx="8" fill="url(#g)"/>
+  <text x="46" y="388" font-size="13" text-anchor="middle">🔒</text>
+  <text x="70" y="386" font-size="12.5" font-weight="600" fill="#f4f3fa">Privacy &amp; data</text>
+  <text x="264" y="387" font-size="15" fill="#7c788f" text-anchor="end">›</text>
+
+  <!-- Row: Notifications -->
+  <rect x="22" y="410" width="256" height="46" rx="12" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="32" y="420" width="28" height="28" rx="8" fill="url(#g)"/>
+  <text x="46" y="440" font-size="13" text-anchor="middle">🔔</text>
+  <text x="70" y="438" font-size="12.5" font-weight="600" fill="#f4f3fa">Notifications</text>
+  <text x="264" y="439" font-size="15" fill="#7c788f" text-anchor="end">›</text>
+
+  <!-- Row: Help & support -->
+  <rect x="22" y="462" width="256" height="46" rx="12" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="32" y="472" width="28" height="28" rx="8" fill="url(#g)"/>
+  <text x="46" y="492" font-size="13" text-anchor="middle">❓</text>
+  <text x="70" y="490" font-size="12.5" font-weight="600" fill="#f4f3fa">Help &amp; support</text>
+  <text x="264" y="491" font-size="15" fill="#7c788f" text-anchor="end">›</text>
+
+  <!-- Bottom tab bar -->
+  <rect x="12" y="540" width="276" height="58" rx="0" fill="#0b0a12"/>
+  <line x1="12" y1="540" x2="288" y2="540" stroke="#252333" stroke-width="1"/>
+  <text x="60" y="568" font-size="16" text-anchor="middle" fill="#7c788f">🏠</text>
+  <text x="60" y="584" font-size="8" text-anchor="middle" fill="#7c788f">Home</text>
+  <text x="120" y="568" font-size="16" text-anchor="middle" fill="#7c788f">🎙️</text>
+  <text x="120" y="584" font-size="8" text-anchor="middle" fill="#7c788f">Record</text>
+  <text x="180" y="568" font-size="16" text-anchor="middle" fill="#7c788f">📄</text>
+  <text x="180" y="584" font-size="8" text-anchor="middle" fill="#7c788f">Files</text>
+  <text x="240" y="568" font-size="16" text-anchor="middle" fill="#b794ff">⚙️</text>
+  <text x="240" y="584" font-size="8" font-weight="700" text-anchor="middle" fill="#b794ff">Settings</text>
+</svg>

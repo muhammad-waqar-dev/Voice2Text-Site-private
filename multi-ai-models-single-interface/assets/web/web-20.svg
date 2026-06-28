@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Transcript">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/app</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <!-- CONTENT within x 22..628, y 52..402 -->
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)"/><rect x="41" y="62" width="6" height="9" rx="3" fill="#fff"/>
+  <text x="62" y="73" font-size="15" font-weight="800" fill="#f4f3fa">Voice<tspan fill="#ff7ab8">2</tspan>Text</text>
+  <text x="300" y="73" font-size="12" font-weight="600" fill="#cfcde0">Transcript</text>
+  <line x1="10" y1="94" x2="630" y2="94" stroke="#252333"/>
+
+  <!-- top right buttons -->
+  <rect x="468" y="60" width="64" height="24" rx="10" fill="url(#g)"/>
+  <text x="500" y="76" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">Save</text>
+  <rect x="540" y="60" width="68" height="24" rx="10" fill="#1a1825" stroke="#2c2940"/>
+  <text x="574" y="76" font-size="11" font-weight="600" fill="#cfcde0" text-anchor="middle">Export</text>
+
+  <!-- reading column -->
+  <text x="320" y="124" font-size="20" font-weight="800" fill="#f4f3fa" text-anchor="middle">Team standup</text>
+  <text x="320" y="144" font-size="11" fill="#9b98ad" text-anchor="middle">Whisper · 🇬🇧 English · 2:14</text>
+
+  <!-- paragraph 1 -->
+  <rect x="170" y="162" width="48" height="18" rx="9" fill="#16151f" stroke="#2c2940"/>
+  <text x="194" y="174" font-size="10" font-weight="600" fill="#b794ff" text-anchor="middle">00:00</text>
+  <rect x="170" y="188" width="300" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="170" y="202" width="300" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="170" y="216" width="210" height="9" rx="4" fill="#43405a"/>
+
+  <!-- paragraph 2 -->
+  <rect x="170" y="242" width="48" height="18" rx="9" fill="#16151f" stroke="#2c2940"/>
+  <text x="194" y="254" font-size="10" font-weight="600" fill="#b794ff" text-anchor="middle">00:18</text>
+  <rect x="170" y="268" width="300" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="170" y="282" width="262" height="9" rx="4" fill="#43405a"/>
+
+  <!-- paragraph 3 -->
+  <rect x="170" y="308" width="48" height="18" rx="9" fill="#16151f" stroke="#2c2940"/>
+  <text x="194" y="320" font-size="10" font-weight="600" fill="#b794ff" text-anchor="middle">01:02</text>
+  <rect x="170" y="334" width="300" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="170" y="348" width="300" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="170" y="362" width="180" height="9" rx="4" fill="#43405a"/>
+</svg>

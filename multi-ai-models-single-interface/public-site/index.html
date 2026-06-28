@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — Many AI models, one interface | Free open-source speech-to-text</title>
+<meta name="description" content="A free, open-source voice-to-text app. Pick any AI model — Chinese, Japanese, Whisper — with automatic orchestration. Web + mobile, Python backend. Join the waitlist." />
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+<!-- Charts are hand-rolled inline SVG — zero dependencies, fully offline. -->
+<link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<nav><div class="wrap">
+  <a href="index.html" aria-label="Home"><img class="logo" src="../assets/logo.svg" alt="Voice2Text" /></a>
+  <div class="links">
+    <a href="#concept">Concept</a>
+    <a href="#solutions">Solutions</a>
+    <a href="#preview">App preview</a>
+    <a href="#features">Features</a>
+    <a href="#vote">Vote</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="waitlist.html" class="btn join">🚀 Join <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div></nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero">
+  <div class="aurora"><i class="b1"></i><i class="b2"></i><i class="b3"></i></div>
+  <div class="wrap">
+    <div>
+      <span class="chip">🎙️ <b>Free</b> · Open-source · <b>99+ languages</b></span>
+      <h1>Speech to text,<br>in <span class="grad">any</span> language.</h1>
+      <p>Pick <b style="color:#fff">any AI model</b> — Chinese, Japanese, Whisper — behind one clean interface. If a model goes down or runs out of quota, we <b style="color:#fff">auto-switch</b>. No shared API key, no lock-in.</p>
+      <div class="cta">
+        <a href="waitlist.html" class="btn ondark">🚀 Join the waitlist</a>
+        <a href="#preview" class="btn ghost ondark">See the app →</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="n"><span class="statnum" data-to="99">0</span>+</div><div class="l">Languages</div></div>
+        <div class="stat"><div class="n"><span class="statnum" data-to="12">0</span></div><div class="l">AI models</div></div>
+        <div class="stat"><div class="n grad">$<span class="statnum" data-to="3">0</span></div><div class="l">From / month</div></div>
+        <div class="stat"><div class="n"><span class="statnum" data-to="100">0</span>%</div><div class="l">Open-source</div></div>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="ring"></div>
+      <img src="../assets/mobile/mobile-1.svg" alt="Voice2Text mobile app" />
+    </div>
+  </div>
+</header>
+
+<!-- ============ 01 WHAT WE'RE BUILDING ============ -->
+<section id="build"><div class="wrap reveal">
+  <div class="eyebrow">The vision</div>
+  <h2>What we're building</h2>
+  <p class="lead">A public, free voice-to-text app for <b>web + mobile</b>, powered by <b>multiple open-source AI models</b> — not just one. Users switch models freely, and the app keeps working even when an individual model fails or hits its quota. Next: React web + Flutter mobile on a Python backend.</p>
+  <div class="grid g3" style="margin-top:30px">
+    <div class="card"><div class="ico">🎙️</div><h3>Record or upload</h3><p>Speak in-app or upload audio. We normalize to 16 kHz mono, chunk long files, and transcribe.</p></div>
+    <div class="card"><div class="ico">🔀</div><h3>Pick any model</h3><p>A clean picker of models with languages, speed and "offline?" tags. Choose what fits your language.</p></div>
+    <div class="card"><div class="ico">🛟</div><h3>Never breaks</h3><p>If your model is down or over quota, the orchestrator falls back to the next best one — transparently.</p></div>
+  </div>
+</div></section>
+
+<!-- ============ 02 TWO CONCEPTS ============ -->
+<section id="concept" class="soft"><div class="wrap reveal">
+  <div class="eyebrow">Definitions — get these right first</div>
+  <h2>Two concepts, correctly separated</h2>
+  <p class="lead">These are <b>two different things</b> people constantly confuse. Keep them separate; they compose beautifully.</p>
+  <div class="concept" style="margin-top:24px">
+    <div class="card"><span class="pilltag">Concept A</span>
+      <h3 style="margin-top:14px">User picks the model</h3>
+      <p style="margin-top:8px">A <b>Model Picker + Engine Registry</b>. The user chooses a Chinese model, a Japanese model, or any model that supports the language they need. <span class="ok">✓ Easy</span> once every engine sits behind one interface.</p></div>
+    <div class="card b"><span class="pilltag">Concept B</span>
+      <h3 style="margin-top:14px">AI Orchestration</h3>
+      <p style="margin-top:8px">"One model stops / its daily quota ends → auto-switch." An <b>AI Gateway / Router</b> with health checks, circuit breakers, and <b>fallback chains</b>. <span class="ok">✓</span> Exactly what <b>LiteLLM</b> &amp; <b>Portkey</b> (open-source) do.</p></div>
+  </div>
+  <div class="compose">🧩 <b>They compose:</b> the user sets a <b>preference</b> (A); the orchestrator <b>honors it but auto-falls-back</b> (B) if that model is unavailable — e.g. <i>"switched to Whisper because SenseVoice was over quota."</i></div>
+
+  <div class="diagram">
+    <svg viewBox="0 0 760 420" role="img" aria-label="Single interface connected to multiple AI models">
+      <defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient></defs>
+      <g stroke="url(#dg)" stroke-width="1.8" opacity=".7" fill="none">
+        <line class="pulse" x1="380" y1="210" x2="120" y2="70"/><line class="pulse" x1="380" y1="210" x2="120" y2="350"/>
+        <line class="pulse" x1="380" y1="210" x2="640" y2="70"/><line class="pulse" x1="380" y1="210" x2="640" y2="350"/>
+        <line class="pulse" x1="380" y1="210" x2="70" y2="210"/><line class="pulse" x1="380" y1="210" x2="690" y2="210"/>
+        <line class="pulse" x1="380" y1="210" x2="380" y2="48"/>
+      </g>
+      <g font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#12101e" text-anchor="middle" font-weight="700">
+        <g><circle cx="120" cy="70" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="120" y="67">Whisper</text><text x="120" y="81" fill="#9a97ad" font-weight="400" font-size="10">99+ lang</text></g>
+        <g><circle cx="120" cy="350" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="120" y="347">SenseVoice</text><text x="120" y="361" fill="#9a97ad" font-weight="400" font-size="10">🇨🇳 fast</text></g>
+        <g><circle cx="640" cy="70" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="640" y="67">Qwen3-ASR</text><text x="640" y="81" fill="#9a97ad" font-weight="400" font-size="10">52 langs</text></g>
+        <g><circle cx="640" cy="350" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="640" y="347">Kotoba</text><text x="640" y="361" fill="#9a97ad" font-weight="400" font-size="10">🇯🇵 JP</text></g>
+        <g><circle cx="70" cy="210" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="70" y="207">Vosk</text><text x="70" y="221" fill="#9a97ad" font-weight="400" font-size="10">offline</text></g>
+        <g><circle cx="690" cy="210" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="690" y="207">Groq</text><text x="690" y="221" fill="#9a97ad" font-weight="400" font-size="10">BYOK</text></g>
+        <g><circle cx="380" cy="48" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="380" y="45">Moonshine</text><text x="380" y="59" fill="#9a97ad" font-weight="400" font-size="10">edge</text></g>
+      </g>
+      <circle cx="380" cy="210" r="74" fill="none" stroke="url(#dg)" stroke-width="1.5" opacity=".5"/>
+      <circle class="core" cx="380" cy="210" r="58" fill="url(#dg)"/>
+      <text x="380" y="206" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#fff">ORCHESTRATOR</text>
+      <text x="380" y="223" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#f0e9ff">single interface</text>
+    </svg>
+  </div>
+</div></section>
+
+<!-- ============ 03 PROBLEMS ============ -->
+<section id="problems"><div class="wrap reveal">
+  <div class="eyebrow">Why this is hard — in plain language</div>
+  <h2>Real-world problems for end users</h2>
+  <p class="lead">What actually goes wrong for the person using the app — and what each problem really means.</p>
+  <div class="grid g3" style="margin-top:30px">
+    <div class="card"><div class="ico">🚫</div><h3>"Quota exceeded"</h3><p><b>Definition:</b> a free model allows only N requests/day. <b>Problem:</b> at request N+1 everyone is blocked and the transcript just fails.</p></div>
+    <div class="card"><div class="ico">💥</div><h3>"Model is down"</h3><p><b>Definition:</b> a provider has an outage. <b>Problem:</b> the whole app feels broken though only one model failed.</p></div>
+    <div class="card"><div class="ico">🌐</div><h3>"My language isn't supported"</h3><p><b>Definition:</b> a model covers only some languages. <b>Problem:</b> a Cantonese or Japanese user gets garbage from an English-only model.</p></div>
+    <div class="card"><div class="ico">🐢</div><h3>"It's so slow"</h3><p><b>Definition:</b> big models on weak hardware. <b>Problem:</b> users wait 30s for a 10s clip and give up.</p></div>
+    <div class="card"><div class="ico">🔓</div><h3>"Where did my audio go?"</h3><p><b>Definition:</b> cloud models send audio off-device. <b>Problem:</b> sensitive voice notes leave the device — a privacy issue.</p></div>
+    <div class="card"><div class="ico">💸</div><h3>"Why is it suddenly paid?"</h3><p><b>Definition:</b> free credits run out. <b>Problem:</b> a free app starts demanding a card, breaking trust.</p></div>
+  </div>
+</div></section>
+
+<!-- ============ 04 SHARED KEY TRAP ============ -->
+<section id="sharedkey" class="soft"><div class="wrap reveal">
+  <div class="eyebrow">The single most important risk</div>
+  <h2>The shared-API-key trap</h2>
+  <div class="warn" style="margin-top:20px">
+    <h3>⚠️ One API key in <code>.env</code> for a public app is a trap.</h3>
+    <p style="margin:0;color:var(--ink2)">A single shared key means <b class="bad">one free quota burns for everyone in minutes</b>, <b class="bad">one abuser kills the app</b>, the key <b class="bad">will leak</b> if it touches client code, and <b class="bad">most free tiers' Terms of Service forbid</b> proxying one account to many users (→ account ban).</p>
+  </div>
+  <h3 style="margin:28px 0 10px;font-size:21px">The clean fix for a "fully open-source + public" app — combine these:</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th style="width:26%">Layer</th><th style="width:30%">What</th><th>Why it solves your problem</th></tr></thead>
+      <tbody>
+        <tr><td><span class="feat">⭐ Self-host the open-source models</span><br><span class="note">Whisper, SenseVoice, Vosk, Qwen3-ASR…</span></td><td>Run them on <b>your</b> server / GPU</td><td><b class="ok">No API key, no per-day quota at all</b> — you trade per-request quota for compute. Fits "fully open-source, multiple models, public."</td></tr>
+        <tr><td><span class="feat">Per-user rate limit (Redis)</span></td><td>Cap audio-minutes per user / IP / day</td><td>Protects <b>your</b> compute from abuse even with no keys.</td></tr>
+        <tr><td><span class="feat">Orchestrator</span></td><td>Honor the user's model choice + auto-failover</td><td>Delivers Concept A + Concept B together.</td></tr>
+        <tr><td><span class="feat">Optional: BYOK</span></td><td>Users paste <b>their own</b> Groq/HF key (encrypted)</td><td><b>Their</b> quota, not yours — so there's <b>no shared key, ever.</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="compose" style="margin-top:18px">✅ <b>So:</b> <i>self-host = no shared key + unlimited (your compute) + per-user caps</i>, with BYOK as an opt-in for cloud models. <b class="bad">Never ship one shared key.</b></div>
+</div></section>
+
+<!-- ============ 05 SOLUTIONS ============ -->
+<section id="solutions"><div class="wrap reveal">
+  <div class="eyebrow">How many solutions really exist?</div>
+  <h2>4 feasible solutions — pick what fits</h2>
+  <p class="lead">Four viable architectures trading off <b>cost</b>, <b>speed</b>, <b>privacy</b>, and <b>complexity</b>. Each shows its limitations, best use case, and a monthly cost band. <b>Vote for your favourite below ↓</b></p>
+  <div class="grid g4" style="margin-top:30px">
+    <div class="sol"><span class="tier">Cheapest</span><h3 style="margin-top:14px">① Free-Cloud Orchestrator</h3>
+      <div class="price">$3<span> /mo</span></div><div class="sub">$0–$5 · free tiers + BYOK</div>
+      <p style="font-size:14px;color:var(--gray);margin:8px 0 0">Orchestrate free cloud APIs (Groq, HF, Cloudflare). Heavy users bring their own key.</p>
+      <ul><li class="pro">Almost free; zero infra</li><li class="pro">Very fast (Groq LPU)</li><li class="con">Depends on 3rd-party quotas</li><li class="con">Audio leaves device</li></ul>
+      <div class="best"><b>Best for:</b> launching the MVP fast on a tiny budget.</div></div>
+    <div class="sol"><span class="tier">Budget · Private</span><h3 style="margin-top:14px">② CPU Self-Host</h3>
+      <div class="price">$12<span> /mo</span></div><div class="sub">$5–$20 · one small VPS</div>
+      <p style="font-size:14px;color:var(--gray);margin:8px 0 0">faster-whisper INT8 / Vosk / SenseVoice on a CPU VPS. No keys, no quotas.</p>
+      <ul><li class="pro">Fully open-source; no shared key</li><li class="pro">Audio stays private</li><li class="pro">Predictable flat cost</li><li class="con">Slower (CPU)</li></ul>
+      <div class="best"><b>Best for:</b> privacy-first, moderate traffic.</div></div>
+    <div class="sol recommended"><div class="ribbon">BEST FIT</div><span class="tier gold">Intermediate</span><h3 style="margin-top:14px">③ Hybrid Smart-Router</h3>
+      <div class="price">$25<span> /mo</span></div><div class="sub">$15–$40 · self-host + cloud burst</div>
+      <p style="font-size:14px;color:var(--gray);margin:8px 0 0">Self-hosted default; bursts to cloud / serverless GPU for spikes. BYOK supported.</p>
+      <ul><li class="pro">Best balance of cost / speed</li><li class="pro">Graceful scaling, strong uptime</li><li class="pro">No shared key; private default</li><li class="con">More complexity</li></ul>
+      <div class="best"><b>Best for:</b> the recommended production path.</div></div>
+    <div class="sol"><span class="tier">Fastest · Scale</span><h3 style="margin-top:14px">④ GPU Powerhouse</h3>
+      <div class="price">$120<span> /mo</span></div><div class="sub">$50–$300 · or serverless</div>
+      <p style="font-size:14px;color:var(--gray);margin:8px 0 0">Dedicated/serverless GPU running Whisper large-v3 / Qwen3-ASR at real-time.</p>
+      <ul><li class="pro">Fastest + most accurate</li><li class="pro">Real-time streaming, high concurrency</li><li class="con">Highest cost; ops</li><li class="con">Idle GPU cost</li></ul>
+      <div class="best"><b>Best for:</b> scale &amp; real-time apps.</div></div>
+  </div>
+</div></section>
+
+<!-- ============ 06 CHARTS ============ -->
+<section id="charts" class="soft"><div class="wrap reveal">
+  <div class="eyebrow">Comparative analysis</div>
+  <h2>Compare: pricing, performance &amp; ranking</h2>
+  <p class="lead">Scores are indicative (1–10 where noted) to aid reasoning — not hard benchmarks. The user-likes chart updates live as you vote.</p>
+  <div class="grid g2" style="margin-top:30px">
+    <div class="chartbox"><h3>Monthly cost</h3><p class="cap">USD per month (typical)</p><div id="cPrice"></div></div>
+    <div class="chartbox"><h3>Performance &amp; accuracy</h3><p class="cap">Relative score, 1–10</p><div id="cPerf"></div></div>
+    <div class="chartbox"><h3>Multi-factor ranking</h3><p class="cap">Speed · accuracy · privacy · scale · ease · cost</p><div id="cRadar"></div></div>
+    <div class="chartbox"><h3>User likes</h3><p class="cap">Live — vote below</p><div id="cLikes"></div></div>
+  </div>
+  <div class="chartbox" style="margin-top:18px"><h3>Overall MVP-fit score</h3><p class="cap">Out of 100</p><div id="cRank"></div></div>
+</div></section>
+
+<!-- ============ 07 APP PREVIEW ============ -->
+<section id="preview"><div class="wrap reveal">
+  <div class="eyebrow">Designed, not just described</div>
+  <h2>App preview</h2>
+  <p class="lead">Mockups of the planned mobile &amp; desktop experience — <b>36 screens each</b>, the full journey end-to-end. Slide to explore. (Concept designs; the real apps come next on a Python backend.)</p>
+  <div class="tabs">
+    <button id="tabM" class="on" onclick="showTab('mobile')">📱 Mobile app</button>
+    <button id="tabW" onclick="showTab('web')">🖥️ Desktop app</button>
+  </div>
+  <div class="gallery-wrap">
+    <button class="gal-nav gal-prev" onclick="galSlide(-1)" aria-label="Previous screens">‹</button>
+    <div id="galM" class="gallery mobiles"></div>
+    <div id="galW" class="gallery webs hidden"></div>
+    <button class="gal-nav gal-next" onclick="galSlide(1)" aria-label="Next screens">›</button>
+  </div>
+</div></section>
+
+<!-- ============ 08 FEATURES TABLE ============ -->
+<section id="features" class="soft"><div class="wrap reveal">
+  <div class="eyebrow">At a glance</div>
+  <h2>Features &amp; how we achieve them</h2>
+  <p class="lead">What the app does, what it means, how it's built, and when it lands.</p>
+  <div class="tablewrap" style="margin-top:24px">
+    <table>
+      <thead><tr><th style="width:22%">Feature</th><th style="width:30%">What it means</th><th>How we achieve it</th><th style="width:12%">Stage</th></tr></thead>
+      <tbody>
+        <tr><td class="feat">Multi-language</td><td>Transcribe 99+ languages, CN/JP first-class</td><td>Whisper large-v3 default + SenseVoice (CN) / Kotoba (JP) routing</td><td><span class="stage s-mvp">MVP</span></td></tr>
+        <tr><td class="feat">Switch models</td><td>User chooses any model, any time</td><td>Model registry behind one engine interface (Concept A)</td><td><span class="stage s-mvp">MVP</span></td></tr>
+        <tr><td class="feat">Auto-failover</td><td>Keeps working when a model dies / hits quota</td><td>Orchestrator: health checks + fallback chains (LiteLLM/Portkey)</td><td><span class="stage s-v1">v1</span></td></tr>
+        <tr><td class="feat">No shared key</td><td>Public-safe, no quota burn or ToS ban</td><td>Self-host models + per-user limits + optional BYOK</td><td><span class="stage s-mvp">MVP</span></td></tr>
+        <tr><td class="feat">Offline / on-device</td><td>Works with no network; audio never leaves device</td><td>Vosk / Moonshine on mobile (Flutter/RN)</td><td><span class="stage s-later">Later</span></td></tr>
+        <tr><td class="feat">Privacy</td><td>Sensitive audio stays on your infra</td><td>Self-hosted inference; consent + retention controls</td><td><span class="stage s-v1">v1</span></td></tr>
+        <tr><td class="feat">Export</td><td>Save transcripts in standard formats</td><td>.txt / .srt / .vtt with word-level timestamps</td><td><span class="stage s-v1">v1</span></td></tr>
+        <tr><td class="feat">Web + Mobile</td><td>One backend, two clients</td><td>React web + Flutter mobile + Python backend</td><td><span class="stage s-later">Later</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+
+<!-- ============ 09 VOTE + COMMENTS ============ -->
+<section id="vote"><div class="wrap reveal">
+  <div class="eyebrow">Help us decide</div>
+  <h2>Which solution should we build first?</h2>
+  <p class="lead">Tap to vote for the solution that's <b>cheaper, faster, or best fits your needs</b>. The user-likes chart above updates live.</p>
+  <div class="vote-row" id="voteRow">
+    <div class="vote-card"><div class="lbl">① Free-Cloud</div><div class="count" id="v0">0</div><button class="btn vote-btn" onclick="vote(0)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">② CPU Self-Host</div><div class="count" id="v1">0</div><button class="btn vote-btn" onclick="vote(1)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">③ Hybrid ⭐</div><div class="count" id="v2">0</div><button class="btn vote-btn" onclick="vote(2)">👍 Vote</button></div>
+    <div class="vote-card"><div class="lbl">④ GPU</div><div class="count" id="v3">0</div><button class="btn vote-btn" onclick="vote(3)">👍 Vote</button></div>
+  </div>
+
+  <h3 style="margin:36px 0 6px;font-size:22px">What users are saying</h3>
+  <div class="tsummary" id="tsummary"></div>
+  <div class="slider-wrap">
+    <div class="slider" id="slider"></div>
+    <div class="dots" id="dots"></div>
+    <div class="slider-nav"><button onclick="slide(-1)" aria-label="Previous">‹</button><button onclick="slide(1)" aria-label="Next">›</button></div>
+  </div>
+
+  <div class="rate-band">
+  <div class="rate-grid">
+    <div class="formcard rate-form">
+    <h3 style="font-size:20px;margin-bottom:14px">Leave a rating &amp; comment</h3>
+    <div class="field"><label>Your name (optional)</label><input id="cmName" placeholder="e.g. Aisha" /></div>
+    <div class="field"><label>Which solution fits you best?</label>
+      <select id="cmSol"><option value="0">① Free-Cloud Orchestrator</option><option value="1">② CPU Self-Host</option><option value="2" selected>③ Hybrid Smart-Router</option><option value="3">④ GPU Powerhouse</option></select></div>
+    <div class="field"><label>Your rating: <b id="rateVal">5</b>/5</label>
+      <div class="starpick" id="starpick" role="radiogroup" aria-label="Rating out of 5 stars">
+        <span data-v="1" role="radio" aria-label="1 star">★</span><span data-v="2" role="radio" aria-label="2 stars">★</span><span data-v="3" role="radio" aria-label="3 stars">★</span><span data-v="4" role="radio" aria-label="4 stars">★</span><span data-v="5" role="radio" aria-label="5 stars">★</span>
+      </div><input type="hidden" id="cmRate" value="5" /></div>
+    <div class="field"><label>Comment — what's better / cheaper / what you need</label>
+      <textarea id="cmText" rows="3" placeholder="e.g. Hybrid feels right — private but still fast for Japanese."></textarea></div>
+    <button class="btn" onclick="submitComment()">Post comment</button>
+    <p class="note" style="margin-top:10px">Demo mode stores locally. Once the <code>waitingList-service</code> (Supabase) endpoint is configured, it posts to the backend.</p>
+    </div>
+    <div class="rate-art"><span class="rate-glow"></span><img src="../assets/mobile/mobile-3.svg" alt="Voice2Text app — transcript screen" /></div>
+  </div></div>
+</div></section>
+
+<!-- ============ 10 WAITLIST ============ -->
+<section id="waitlist" class="waitsec">
+  <div class="aurora"><i class="b1"></i><i class="b2"></i></div>
+  <div class="wrap"><div class="waitband reveal">
+    <div class="counter">🎙️ <b>Voice2Text</b> · be first in line</div>
+    <div class="eyebrow">Be first</div>
+    <h2>Join the waitlist</h2>
+    <p class="lead">Tell us which solution you'd pay for and what result you need. We'll email you when the Voice2Text app is live.</p>
+    <div class="formcard">
+      <div class="field"><label>Email *</label><input id="wlEmail" type="email" placeholder="you@example.com" required /></div>
+      <div class="field"><label>Preferred solution</label>
+        <select id="wlSol"><option value="cheapest">① Cheapest ($5–$20)</option><option value="cpu">② Budget / Private</option><option value="hybrid" selected>③ Hybrid (recommended)</option><option value="gpu">④ Fastest / Scale</option><option value="unsure">Not sure yet</option></select></div>
+      <div class="field"><label>Main language you need</label><input id="wlLang" placeholder="e.g. Chinese, Japanese, Urdu, English…" /></div>
+      <div class="field"><label>What result matters most?</label>
+        <select id="wlGoal"><option>Cheapest possible</option><option>Fastest / real-time</option><option>Most accurate</option><option>Most private (offline)</option><option>Best balance</option></select></div>
+      <button class="btn" style="width:100%;justify-content:center" onclick="joinWaitlist()">🚀 Join the waitlist</button>
+      <p class="note" style="margin-top:10px;text-align:center">No spam. One confirmation email. Leave any time.</p>
+    </div>
+  </div></div>
+</section>
+
+<footer><div class="wrap">
+  <div class="brand"><img src="../assets/logo-mark.svg" alt="" /><b>Voice<span class="grad">2</span>Text</b></div>
+  <p>Many AI models, one interface. Concept &amp; waitlist MVP — charts &amp; votes are indicative; verify model quotas/licenses before launch.</p>
+  <p>Architecture in the project's <code>core-concept/</code> docs. Backend: <code>waitingList-service/</code> (Supabase + Resend). Hosting: Cloudflare Pages. Next: React web + Flutter mobile + Python backend.</p>
+  <p class="note"><a href="index.html">Home</a> · <a href="waitlist.html">Waitlist</a> · <a href="privacy.html">Privacy</a></p>
+</div></footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="../assets/app.js"></script>
+</body>
+</html>

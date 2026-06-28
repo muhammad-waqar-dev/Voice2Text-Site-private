@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Notifications">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/settings/notifications</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+
+  <!-- App top bar -->
+  <rect x="10" y="40" width="620" height="44" rx="8" fill="#14131d"/>
+  <rect x="10" y="76" width="620" height="8" fill="#14131d"/>
+  <circle cx="36" cy="62" r="12" fill="url(#g)"/>
+  <path d="M36 56 v12 M31 59 v6 M41 59 v6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="56" y="66" font-size="14" font-weight="700" fill="#f4f3fa">Voice2Text</text>
+  <text x="540" y="66" font-size="11" fill="#9b98ad">Settings</text>
+  <circle cx="610" cy="62" r="11" fill="#1a1825" stroke="#2c2940"/>
+  <text x="610" y="66" font-size="9.5" fill="#b794ff" text-anchor="middle">WA</text>
+
+  <!-- Settings sidebar -->
+  <rect x="10" y="94" width="150" height="316" fill="#121019"/>
+  <line x1="160" y1="94" x2="160" y2="410" stroke="#252333"/>
+  <text x="24" y="116" font-size="10" fill="#7c788f" letter-spacing="1">SETTINGS</text>
+  <text x="30" y="145" font-size="11.5" fill="#9b98ad">Models</text>
+  <text x="30" y="178" font-size="11.5" fill="#9b98ad">Account</text>
+  <rect x="16" y="192" width="138" height="30" rx="8" fill="#1d1830"/>
+  <rect x="16" y="192" width="3" height="30" rx="1.5" fill="#b794ff"/>
+  <text x="30" y="211" font-size="11.5" font-weight="600" fill="#b794ff">Notifications</text>
+  <text x="30" y="240" font-size="11.5" fill="#9b98ad">Language</text>
+  <text x="30" y="270" font-size="11.5" fill="#9b98ad">Privacy</text>
+  <text x="30" y="300" font-size="11.5" fill="#9b98ad">About</text>
+
+  <!-- Main content -->
+  <text x="180" y="118" font-size="16" font-weight="700" fill="#f4f3fa">Notifications</text>
+  <text x="180" y="135" font-size="10.5" fill="#7c788f">Choose what Voice2Text tells you about</text>
+
+  <!-- Row: Transcription complete ON -->
+  <rect x="180" y="150" width="430" height="42" rx="9" fill="#16151f" stroke="#252333"/>
+  <text x="196" y="176" font-size="12" fill="#f4f3fa">Transcription complete</text>
+  <rect x="556" y="161" width="40" height="20" rx="10" fill="url(#g)"/>
+  <circle cx="586" cy="171" r="8" fill="#fff"/>
+
+  <!-- Row: Weekly summary ON -->
+  <rect x="180" y="200" width="430" height="42" rx="9" fill="#16151f" stroke="#252333"/>
+  <text x="196" y="226" font-size="12" fill="#f4f3fa">Weekly summary</text>
+  <rect x="556" y="211" width="40" height="20" rx="10" fill="url(#g)"/>
+  <circle cx="586" cy="221" r="8" fill="#fff"/>
+
+  <!-- Row: Tips & tricks OFF -->
+  <rect x="180" y="250" width="430" height="42" rx="9" fill="#16151f" stroke="#252333"/>
+  <text x="196" y="276" font-size="12" fill="#f4f3fa">Tips &amp; tricks</text>
+  <rect x="556" y="261" width="40" height="20" rx="10" fill="#2c2940"/>
+  <circle cx="566" cy="271" r="8" fill="#9b98ad"/>
+
+  <!-- Row: Product updates OFF -->
+  <rect x="180" y="300" width="430" height="42" rx="9" fill="#16151f" stroke="#252333"/>
+  <text x="196" y="326" font-size="12" fill="#f4f3fa">Product updates</text>
+  <rect x="556" y="311" width="40" height="20" rx="10" fill="#2c2940"/>
+  <circle cx="566" cy="321" r="8" fill="#9b98ad"/>
+
+  <!-- Row: Email me a copy ON -->
+  <rect x="180" y="350" width="430" height="42" rx="9" fill="#16151f" stroke="#252333"/>
+  <text x="196" y="376" font-size="12" fill="#f4f3fa">Email me a copy</text>
+  <rect x="556" y="361" width="40" height="20" rx="10" fill="url(#g)"/>
+  <circle cx="586" cy="371" r="8" fill="#fff"/>
+</svg>

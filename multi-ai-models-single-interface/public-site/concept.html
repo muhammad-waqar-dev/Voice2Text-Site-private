@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — Two concepts</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+<link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="index.html" aria-label="Home"><img class="logo" src="../assets/logo.svg" alt="Voice2Text" /></a>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <a href="index.html#solutions">Solutions</a>
+    <a href="index.html#preview">App preview</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="waitlist.html" class="btn join">🚀 Join <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div></nav>
+
+<section id="concept" class="soft"><div class="wrap reveal">
+  <div class="eyebrow">Definitions — get these right first</div>
+  <h2>Two concepts, correctly separated</h2>
+  <p class="lead">These are <b>two different things</b> people constantly confuse. Keep them separate; they compose beautifully.</p>
+  <div class="concept" style="margin-top:24px">
+    <div class="card"><span class="pilltag">Concept A</span>
+      <h3 style="margin-top:14px">User picks the model</h3>
+      <p style="margin-top:8px">A <b>Model Picker + Engine Registry</b>. The user chooses a Chinese model, a Japanese model, or any model that supports the language they need. <span class="ok">✓ Easy</span> once every engine sits behind one interface.</p></div>
+    <div class="card b"><span class="pilltag">Concept B</span>
+      <h3 style="margin-top:14px">AI Orchestration</h3>
+      <p style="margin-top:8px">"One model stops / its daily quota ends → auto-switch." An <b>AI Gateway / Router</b> with health checks, circuit breakers, and <b>fallback chains</b>. <span class="ok">✓</span> Exactly what <b>LiteLLM</b> &amp; <b>Portkey</b> (open-source) do.</p></div>
+  </div>
+  <div class="compose">🧩 <b>They compose:</b> the user sets a <b>preference</b> (A); the orchestrator <b>honors it but auto-falls-back</b> (B) if that model is unavailable — e.g. <i>"switched to Whisper because SenseVoice was over quota."</i></div>
+
+  <div class="diagram">
+    <svg viewBox="0 0 760 420" role="img" aria-label="Single interface connected to multiple AI models">
+      <defs><linearGradient id="dg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient></defs>
+      <g stroke="url(#dg)" stroke-width="1.8" opacity=".7" fill="none">
+        <line class="pulse" x1="380" y1="210" x2="120" y2="70"/><line class="pulse" x1="380" y1="210" x2="120" y2="350"/>
+        <line class="pulse" x1="380" y1="210" x2="640" y2="70"/><line class="pulse" x1="380" y1="210" x2="640" y2="350"/>
+        <line class="pulse" x1="380" y1="210" x2="70" y2="210"/><line class="pulse" x1="380" y1="210" x2="690" y2="210"/>
+        <line class="pulse" x1="380" y1="210" x2="380" y2="48"/>
+      </g>
+      <g font-family="'Segoe UI',sans-serif" font-size="11.5" fill="#12101e" text-anchor="middle" font-weight="700">
+        <g><circle cx="120" cy="70" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="120" y="67">Whisper</text><text x="120" y="81" fill="#9a97ad" font-weight="400" font-size="10">99+ lang</text></g>
+        <g><circle cx="120" cy="350" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="120" y="347">SenseVoice</text><text x="120" y="361" fill="#9a97ad" font-weight="400" font-size="10">🇨🇳 fast</text></g>
+        <g><circle cx="640" cy="70" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="640" y="67">Qwen3-ASR</text><text x="640" y="81" fill="#9a97ad" font-weight="400" font-size="10">52 langs</text></g>
+        <g><circle cx="640" cy="350" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="640" y="347">Kotoba</text><text x="640" y="361" fill="#9a97ad" font-weight="400" font-size="10">🇯🇵 JP</text></g>
+        <g><circle cx="70" cy="210" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="70" y="207">Vosk</text><text x="70" y="221" fill="#9a97ad" font-weight="400" font-size="10">offline</text></g>
+        <g><circle cx="690" cy="210" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="690" y="207">Groq</text><text x="690" y="221" fill="#9a97ad" font-weight="400" font-size="10">BYOK</text></g>
+        <g><circle cx="380" cy="48" r="32" fill="#fff" stroke="#e2def6" stroke-width="1.5"/><text x="380" y="45">Moonshine</text><text x="380" y="59" fill="#9a97ad" font-weight="400" font-size="10">edge</text></g>
+      </g>
+      <circle cx="380" cy="210" r="74" fill="none" stroke="url(#dg)" stroke-width="1.5" opacity=".5"/>
+      <circle class="core" cx="380" cy="210" r="58" fill="url(#dg)"/>
+      <text x="380" y="206" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="13" font-weight="800" fill="#fff">ORCHESTRATOR</text>
+      <text x="380" y="223" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="10.5" fill="#f0e9ff">single interface</text>
+    </svg>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <div class="brand"><img src="../assets/logo-mark.svg" alt="" /><b>Voice<span class="grad">2</span>Text</b></div>
+  <p>Many AI models, one interface — free, open-source voice-to-text.</p>
+  <p class="note"><a href="index.html">Home</a> · <a href="waitlist.html">Waitlist</a> · <a href="privacy.html">Privacy</a></p>
+</div></footer>
+<div class="toast" id="toast"></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

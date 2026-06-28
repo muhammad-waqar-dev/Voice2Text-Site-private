@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Onboarding — Private">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/welcome</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <!-- CONTENT within x 22..628, y 52..402 -->
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)" opacity=".4"/>
+  <rect x="34" y="100" width="260" height="9" rx="4" fill="#43405a"/>
+  <rect x="34" y="150" width="572" height="9" rx="4" fill="#252333"/>
+  <rect x="34" y="170" width="540" height="9" rx="4" fill="#252333"/>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17" opacity=".68"/>
+  <!-- modal card -->
+  <circle cx="320" cy="150" r="130" fill="url(#glow)"/>
+  <rect x="110" y="76" width="420" height="272" rx="18" fill="#16151f" stroke="#252333"/>
+  <!-- shield/lock glyph in gradient circle -->
+  <circle cx="320" cy="134" r="40" fill="url(#g)"/>
+  <path d="M320 110 l18 7 v14 c0 14 -9 22 -18 26 c-9 -4 -18 -12 -18 -26 v-14 z" fill="#16151f" opacity=".25"/>
+  <path d="M320 110 l18 7 v14 c0 14 -9 22 -18 26 c-9 -4 -18 -12 -18 -26 v-14 z" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round"/>
+  <rect x="313" y="130" width="14" height="11" rx="2" fill="#fff"/>
+  <path d="M316 130 v-3 a4 4 0 0 1 8 0 v3" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="320" y="196" text-anchor="middle" font-size="22" font-weight="800" fill="#f4f3fa">Private &amp; offline.</text>
+  <text x="320" y="220" text-anchor="middle" font-size="12" fill="#9b98ad">Self-host or on-device — your audio never</text>
+  <text x="320" y="238" text-anchor="middle" font-size="12" fill="#9b98ad">leaves your servers.</text>
+  <!-- progress dots -->
+  <circle cx="304" cy="266" r="4" fill="#2c2940"/>
+  <circle cx="320" cy="266" r="4" fill="#2c2940"/>
+  <rect x="332" y="262" width="24" height="8" rx="4" fill="url(#g)"/>
+  <!-- primary button -->
+  <rect x="150" y="290" width="340" height="42" rx="10" fill="url(#g)"/>
+  <text x="320" y="316" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Get started</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Offline mode">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT: keep within x 22..278, y 60..575 -->
+
+  <text x="22" y="88" font-size="22" font-weight="700" fill="#f4f3fa">Offline mode</text>
+
+  <!-- Top card: on-device transcription + ON toggle -->
+  <rect x="22" y="106" width="256" height="92" rx="16" fill="#1a1825" stroke="#252333" stroke-width="1"/>
+  <rect x="36" y="122" width="40" height="40" rx="11" fill="url(#g)"/>
+  <text x="56" y="148" font-size="19" text-anchor="middle">📡</text>
+  <text x="88" y="139" font-size="13" font-weight="700" fill="#f4f3fa">On-device transcription</text>
+  <!-- ON toggle -->
+  <rect x="226" y="127" width="40" height="22" rx="11" fill="url(#g)"/>
+  <circle cx="255" cy="138" r="8" fill="#ffffff"/>
+  <text x="36" y="180" font-size="10.5" fill="#9b98ad">Runs Vosk on your device — audio never</text>
+  <text x="36" y="194" font-size="10.5" fill="#9b98ad">leaves your phone.</text>
+
+  <!-- Section -->
+  <text x="22" y="232" font-size="12" font-weight="700" fill="#b794ff" letter-spacing="1">OFFLINE LANGUAGE PACKS</text>
+
+  <!-- English row -->
+  <rect x="22" y="244" width="256" height="56" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="258" width="32" height="32" rx="9" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="50" y="280" font-size="14" text-anchor="middle">🇬🇧</text>
+  <text x="76" y="270" font-size="13" font-weight="600" fill="#f4f3fa">English</text>
+  <text x="76" y="285" font-size="9.5" fill="#7c788f">52 MB</text>
+  <text x="266" y="277" font-size="11" font-weight="700" fill="#4ade80" text-anchor="end">✓ Installed</text>
+
+  <!-- 中文 row -->
+  <rect x="22" y="308" width="256" height="56" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="322" width="32" height="32" rx="9" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="50" y="344" font-size="14" text-anchor="middle">🇨🇳</text>
+  <text x="76" y="334" font-size="13" font-weight="600" fill="#f4f3fa">中文</text>
+  <text x="76" y="349" font-size="9.5" fill="#7c788f">61 MB</text>
+  <text x="266" y="341" font-size="11" font-weight="700" fill="#4ade80" text-anchor="end">✓ Installed</text>
+
+  <!-- 日本語 row (download) -->
+  <rect x="22" y="372" width="256" height="56" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="386" width="32" height="32" rx="9" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="50" y="408" font-size="14" text-anchor="middle">🇯🇵</text>
+  <text x="76" y="398" font-size="13" font-weight="600" fill="#f4f3fa">日本語</text>
+  <text x="76" y="413" font-size="9.5" fill="#7c788f">58 MB</text>
+  <text x="266" y="406" font-size="16" fill="#b794ff" text-anchor="end">⬇</text>
+
+  <!-- Español row (download) -->
+  <rect x="22" y="436" width="256" height="56" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="450" width="32" height="32" rx="9" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="50" y="472" font-size="14" text-anchor="middle">🇪🇸</text>
+  <text x="76" y="462" font-size="13" font-weight="600" fill="#f4f3fa">Español</text>
+  <text x="76" y="477" font-size="9.5" fill="#7c788f">49 MB</text>
+  <text x="266" y="470" font-size="16" fill="#b794ff" text-anchor="end">⬇</text>
+
+  <text x="150" y="540" font-size="10" fill="#7c788f" text-anchor="middle">Packs download once and work fully offline.</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Microphone permission">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT -->
+  <circle cx="150" cy="220" r="120" fill="url(#glow)"/>
+  <rect x="34" y="150" width="232" height="320" rx="16" fill="#16151f" stroke="#252333" stroke-width="1.5"/>
+  <circle cx="150" cy="222" r="48" fill="url(#g)"/>
+  <!-- mic glyph -->
+  <rect x="140" y="196" width="20" height="34" rx="10" fill="#fff"/>
+  <path d="M132 222 a18 18 0 0 0 36 0" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="146" y="240" width="8" height="11" rx="4" fill="#fff"/>
+  <rect x="134" y="251" width="32" height="5" rx="2.5" fill="#fff"/>
+  <text x="150" y="306" font-size="17" font-weight="800" fill="#f4f3fa" text-anchor="middle">Allow microphone access</text>
+  <text x="150" y="334" font-size="12.5" fill="#9b98ad" text-anchor="middle">Voice2Text needs your mic to</text>
+  <text x="150" y="352" font-size="12.5" fill="#9b98ad" text-anchor="middle">record and transcribe.</text>
+  <!-- buttons -->
+  <rect x="58" y="382" width="184" height="44" rx="12" fill="url(#g)"/>
+  <text x="150" y="409" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Allow</text>
+  <rect x="58" y="434" width="184" height="44" rx="12" fill="#1a1825" stroke="#2c2940" stroke-width="1.2"/>
+  <text x="150" y="461" font-size="14" font-weight="600" fill="#9b98ad" text-anchor="middle">Not now</text>
+</svg>

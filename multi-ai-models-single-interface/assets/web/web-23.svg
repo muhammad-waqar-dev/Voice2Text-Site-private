@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Speakers">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/app</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <!-- CONTENT within x 22..628, y 52..402 -->
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)"/><rect x="41" y="62" width="6" height="9" rx="3" fill="#fff"/>
+  <text x="62" y="73" font-size="15" font-weight="800" fill="#f4f3fa">Voice<tspan fill="#ff7ab8">2</tspan>Text</text>
+  <text x="300" y="73" font-size="12" font-weight="600" fill="#cfcde0">Speakers</text>
+  <line x1="10" y1="94" x2="630" y2="94" stroke="#252333"/>
+
+  <!-- detected pill -->
+  <rect x="448" y="60" width="160" height="24" rx="12" fill="#16151f" stroke="#2c2940"/>
+  <circle cx="464" cy="72" r="3.5" fill="#4ade80"/>
+  <text x="476" y="76" font-size="11" font-weight="600" fill="#cfcde0">2 speakers detected</text>
+
+  <!-- block 1: Speaker 1 -->
+  <rect x="22" y="106" width="606" height="64" rx="10" fill="#16151f" stroke="#252333"/>
+  <circle cx="52" cy="138" r="16" fill="url(#g)"/>
+  <text x="52" y="143" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+  <text x="80" y="128" font-size="12" font-weight="700" fill="#f4f3fa">Speaker 1 <tspan font-size="10" font-weight="400" fill="#7c788f">· 00:00</tspan></text>
+  <rect x="80" y="138" width="510" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="80" y="152" width="420" height="9" rx="4" fill="#43405a"/>
+
+  <!-- block 2: Speaker 2 -->
+  <rect x="22" y="178" width="606" height="64" rx="10" fill="#1a1825" stroke="#252333"/>
+  <circle cx="52" cy="210" r="16" fill="#2dd4bf"/>
+  <text x="52" y="215" font-size="13" font-weight="800" fill="#0f0e17" text-anchor="middle">2</text>
+  <text x="80" y="200" font-size="12" font-weight="700" fill="#f4f3fa">Speaker 2 <tspan font-size="10" font-weight="400" fill="#7c788f">· 00:18</tspan></text>
+  <rect x="80" y="210" width="510" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="80" y="224" width="360" height="9" rx="4" fill="#43405a"/>
+
+  <!-- block 3: Speaker 1 -->
+  <rect x="22" y="250" width="606" height="64" rx="10" fill="#16151f" stroke="#252333"/>
+  <circle cx="52" cy="282" r="16" fill="url(#g)"/>
+  <text x="52" y="287" font-size="13" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+  <text x="80" y="272" font-size="12" font-weight="700" fill="#f4f3fa">Speaker 1 <tspan font-size="10" font-weight="400" fill="#7c788f">· 01:02</tspan></text>
+  <rect x="80" y="282" width="510" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="80" y="296" width="470" height="9" rx="4" fill="#43405a"/>
+
+  <!-- block 4: Speaker 2 -->
+  <rect x="22" y="322" width="606" height="64" rx="10" fill="#1a1825" stroke="#252333"/>
+  <circle cx="52" cy="354" r="16" fill="#2dd4bf"/>
+  <text x="52" y="359" font-size="13" font-weight="800" fill="#0f0e17" text-anchor="middle">2</text>
+  <text x="80" y="344" font-size="12" font-weight="700" fill="#f4f3fa">Speaker 2 <tspan font-size="10" font-weight="400" fill="#7c788f">· 02:30</tspan></text>
+  <rect x="80" y="354" width="510" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="80" y="368" width="330" height="9" rx="4" fill="#43405a"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Sign in">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT -->
+  <circle cx="150" cy="150" r="115" fill="url(#glow)"/>
+  <!-- brand header -->
+  <rect x="116" y="92" width="22" height="22" rx="7" fill="url(#g)"/>
+  <rect x="123" y="96" width="7" height="10" rx="3.5" fill="#fff"/>
+  <text x="146" y="109" font-size="15" font-weight="800" fill="#f4f3fa">Voice<tspan fill="#ff7ab8">2</tspan>Text</text>
+  <text x="150" y="172" font-size="21" font-weight="800" fill="#f4f3fa" text-anchor="middle">Create your account</text>
+  <text x="150" y="196" font-size="12.5" fill="#9b98ad" text-anchor="middle">Sync your transcripts across devices.</text>
+  <!-- Google -->
+  <rect x="40" y="248" width="220" height="48" rx="12" fill="#fff"/>
+  <text x="62" y="277" font-size="15" font-weight="700" fill="#1f1d2b">G</text>
+  <text x="150" y="277" font-size="14" font-weight="700" fill="#1f1d2b" text-anchor="middle">Continue with Google</text>
+  <!-- Apple -->
+  <rect x="40" y="306" width="220" height="48" rx="12" fill="#1a1825" stroke="#2c2940" stroke-width="1.2"/>
+  <text x="64" y="338" font-size="17" font-weight="700" fill="#f4f3fa"></text>
+  <text x="150" y="335" font-size="14" font-weight="700" fill="#f4f3fa" text-anchor="middle">Continue with Apple</text>
+  <!-- Email -->
+  <rect x="40" y="364" width="220" height="48" rx="12" fill="url(#g)"/>
+  <text x="150" y="393" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">Continue with email</text>
+  <!-- skip link -->
+  <text x="150" y="460" font-size="12.5" font-weight="600" fill="#7c788f" text-anchor="middle">Skip — use without an account</text>
+</svg>

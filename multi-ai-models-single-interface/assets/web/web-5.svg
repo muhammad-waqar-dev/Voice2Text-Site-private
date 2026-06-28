@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Multi-language">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient></defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="320" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/languages</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)"/><rect x="41" y="62" width="6" height="9" rx="3" fill="#fff"/>
+  <text x="62" y="73" font-size="15" font-weight="800" fill="#f4f3fa">Voice<tspan fill="#ff7ab8">2</tspan>Text</text>
+  <text x="300" y="73" font-size="12" font-weight="600" fill="#cfcde0">Multi-language</text>
+  <line x1="10" y1="94" x2="630" y2="94" stroke="#252333"/>
+  <text x="30" y="120" font-size="13" font-weight="700" fill="#f4f3fa">99+ languages — best model auto-selected per language</text>
+  <g>
+    <rect x="30" y="134" width="288" height="118" rx="14" fill="#16151f" stroke="#252333"/>
+    <text x="48" y="160" font-size="13" font-weight="700" fill="#f4f3fa">🇨🇳 中文 (Chinese)</text><rect x="232" y="146" width="72" height="18" rx="9" fill="#1a1530" stroke="#3a2d6b"/><text x="268" y="159" font-size="9.5" fill="#b794ff" text-anchor="middle">SenseVoice</text>
+    <text x="48" y="190" font-size="13" fill="#dedce8">你好，欢迎使用语音转文字</text><g fill="#43405a"><rect x="48" y="206" width="240" height="8" rx="4"/><rect x="48" y="222" width="200" height="8" rx="4"/></g>
+
+    <rect x="322" y="134" width="288" height="118" rx="14" fill="#16151f" stroke="#252333"/>
+    <text x="340" y="160" font-size="13" font-weight="700" fill="#f4f3fa">🇯🇵 日本語 (Japanese)</text><rect x="518" y="146" width="76" height="18" rx="9" fill="#1a1530" stroke="#3a2d6b"/><text x="556" y="159" font-size="9" fill="#b794ff" text-anchor="middle">Kotoba-Whisper</text>
+    <text x="340" y="190" font-size="13" fill="#dedce8">こんにちは、音声を文字に変換</text><g fill="#43405a"><rect x="340" y="206" width="240" height="8" rx="4"/><rect x="340" y="222" width="190" height="8" rx="4"/></g>
+
+    <rect x="30" y="264" width="288" height="118" rx="14" fill="#16151f" stroke="#252333"/>
+    <text x="48" y="290" font-size="13" font-weight="700" fill="#f4f3fa">🇵🇰 اردو (Urdu)</text><rect x="246" y="276" width="58" height="18" rx="9" fill="#1a1530" stroke="#3a2d6b"/><text x="275" y="289" font-size="9.5" fill="#b794ff" text-anchor="middle">Whisper</text>
+    <text x="288" y="320" font-size="13" fill="#dedce8" text-anchor="end">آواز کو متن میں تبدیل کریں</text><g fill="#43405a"><rect x="78" y="336" width="210" height="8" rx="4"/><rect x="128" y="352" width="160" height="8" rx="4"/></g>
+
+    <rect x="322" y="264" width="288" height="118" rx="14" fill="#16151f" stroke="#252333"/>
+    <text x="340" y="290" font-size="13" font-weight="700" fill="#f4f3fa">🇬🇧 English</text><rect x="536" y="276" width="58" height="18" rx="9" fill="#1a1530" stroke="#3a2d6b"/><text x="565" y="289" font-size="9.5" fill="#b794ff" text-anchor="middle">Whisper</text>
+    <text x="340" y="320" font-size="13" fill="#dedce8">Hello, welcome to Voice2Text.</text><g fill="#43405a"><rect x="340" y="336" width="240" height="8" rx="4"/><rect x="340" y="352" width="200" height="8" rx="4"/></g>
+  </g>
+</svg>

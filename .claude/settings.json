@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(node -e 'new Function\\(require\\(\"fs\"\\).readFileSync\\(\"assets/app.js\",\"utf8\"\\)\\);console.log\\(\"OK\"\\)')",
+      "Bash(node -e 'const j=require\\(\"fs\"\\).readFileSync\\(\"assets/app.js\",\"utf8\"\\); *)",
+      "Bash(python -c ' *)",
+      "Bash(node -e ' *)",
+      "Bash(node -e 'const fs=require\\(\"fs\"\\);const j=fs.readFileSync\\(\"assets/app.js\",\"utf8\"\\); *)",
+      "Bash(ls *.html)",
+      "Bash(ls public-site/)",
+      "Bash(grep -nE '\\\\.waitband \\(input|select\\)|input,select,textarea\\\\{' assets/styles.css)",
+      "Bash(node -e 'const c=require\\(\"fs\"\\).readFileSync\\(\"assets/styles.css\",\"utf8\"\\); *)"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — Privacy Policy</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+<link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+
+<!-- top bar -->
+<nav><div class="wrap">
+  <a href="index.html" aria-label="Home"><img class="logo" src="../assets/logo.svg" alt="Voice2Text" /></a>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <a href="index.html#solutions">Solutions</a>
+    <a href="index.html#preview">App preview</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="waitlist.html" class="btn join">🚀 Join <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div></nav>
+
+<section id="privacy"><div class="wrap reveal" style="max-width:840px">
+  <div class="eyebrow">Legal</div>
+  <h2>Privacy Policy</h2>
+  <p class="lead">Voice2Text is built privacy-first. This page explains what we collect, why, and the choices you have. <i>This is a concept/MVP draft policy — finalize with legal review before public launch.</i></p>
+  <p class="note" style="margin-top:6px">Last updated: 2026-06-28</p>
+
+  <div class="card" style="margin-top:28px">
+    <h3>1. The short version</h3>
+    <p>We collect the <b>minimum</b> needed to run a waitlist and improve the product. Your <b>audio is never sold</b>, and our recommended setup keeps audio on <b>your own servers or device</b> — it doesn't pass through a shared third-party key. Any API keys you add (BYOK) are <b>encrypted</b> and never shared.</p>
+  </div>
+
+  <h3 style="margin:34px 0 8px">2. What we collect</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th style="width:26%">Data</th><th style="width:34%">Why</th><th>Notes</th></tr></thead>
+      <tbody>
+        <tr><td><b>Email</b> (waitlist)</td><td>To notify you when the app launches</td><td>You can ask us to delete it any time. Stored via Supabase.</td></tr>
+        <tr><td><b>Preferences</b> (preferred solution, language, goal)</td><td>To prioritize what we build</td><td>Optional; submitted with the waitlist form.</td></tr>
+        <tr><td><b>Votes &amp; comments</b></td><td>Community feedback on solutions</td><td>In demo mode these stay in your browser (localStorage) only.</td></tr>
+        <tr><td><b>Audio &amp; transcripts</b></td><td>To transcribe your speech</td><td>Processed by the model you choose. With self-host/offline, audio stays on your infra/device and isn't retained without consent.</td></tr>
+        <tr><td><b>Basic technical data</b></td><td>Security &amp; abuse prevention</td><td>e.g. a hashed IP for rate-limiting/vote de-duplication. Not used to identify you.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 style="margin:34px 0 8px">3. How your audio is handled</h3>
+  <div class="grid g3" style="margin-top:10px">
+    <div class="card"><div class="ico">🔒</div><h3>Self-host / offline</h3><p>Recommended mode: audio is transcribed on your own server or on-device (Vosk/Moonshine). It never leaves your control.</p></div>
+    <div class="card"><div class="ico">🔑</div><h3>BYOK keys</h3><p>If you add a Groq/Hugging Face key, it's stored <b>encrypted</b> and used only for your requests — never shared with other users.</p></div>
+    <div class="card"><div class="ico">☁️</div><h3>Cloud models</h3><p>If you opt into a cloud model, that provider processes your audio under <i>their</i> policy. We tell you before using one.</p></div>
+  </div>
+
+  <h3 style="margin:34px 0 8px">4. Third-party services</h3>
+  <p class="lead">We use a small set of providers to run the waitlist and site:</p>
+  <ul style="color:var(--gray);font-size:15px;line-height:1.8">
+    <li><b>Supabase</b> — stores waitlist entries, votes and comments (database + serverless functions).</li>
+    <li><b>Resend</b> — sends your waitlist confirmation email.</li>
+    <li><b>Cloudflare Pages</b> — hosts this static site.</li>
+    <li><b>Model providers</b> (only if you choose a cloud model, e.g. Groq / Hugging Face) — process audio for transcription.</li>
+  </ul>
+
+  <h3 style="margin:34px 0 8px">5. Cookies &amp; local storage</h3>
+  <p class="lead">We don't use advertising or tracking cookies. The site uses your browser's <b>localStorage</b> to remember your votes and comments in demo mode. You can clear it any time from your browser settings.</p>
+
+  <h3 style="margin:34px 0 8px">6. Data retention</h3>
+  <p class="lead">Waitlist data is kept until launch or until you ask us to delete it. Transcripts you create are kept only where you save them (your device/account); we don't retain raw audio after transcription unless you explicitly save it.</p>
+
+  <h3 style="margin:34px 0 8px">7. Your rights</h3>
+  <p class="lead">You can request <b>access</b> to, <b>correction</b> of, or <b>deletion</b> of your data (e.g. GDPR). Email us and we'll action it. You can leave the waitlist at any time.</p>
+
+  <div class="card" style="margin-top:28px;border-left:4px solid var(--v1)">
+    <h3>8. Contact</h3>
+    <p>Questions or a data request? Email <b>privacy@voice2text.app</b> (placeholder). We'll reply within a reasonable time.</p>
+  </div>
+
+  <p style="margin-top:30px"><a href="waitlist.html" class="btn">🚀 Join the waitlist</a> &nbsp; <a href="index.html" class="btn ghost">Back to home</a></p>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="brand"><img src="../assets/logo-mark.svg" alt="" /><b>Voice<span class="grad">2</span>Text</b></div>
+  <p>Many AI models, one interface. This privacy policy is a concept/MVP draft — verify with legal review before public launch.</p>
+  <p class="note"><a href="index.html">Home</a> · <a href="waitlist.html">Waitlist</a> · <a href="privacy.html">Privacy</a></p>
+</div></footer>
+
+<div class="toast" id="toast"></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

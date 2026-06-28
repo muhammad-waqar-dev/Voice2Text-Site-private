@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — 4 feasible solutions</title>
+<link rel="icon" type="image/svg+xml" href="../assets/favicon.svg" />
+<link rel="stylesheet" href="../assets/styles.css" />
+</head>
+<body>
+<section id="solutions"><div class="wrap reveal">
+  <div class="eyebrow">How many solutions really exist?</div>
+  <h2>4 feasible solutions — pick what fits</h2>
+  <p class="lead">Four viable architectures trading off <b>cost</b>, <b>speed</b>, <b>privacy</b>, and <b>complexity</b>. Each shows its limitations, best use case, and a monthly cost band. <b>Vote for your favourite below ↓</b></p>
+  <div class="grid g4" style="margin-top:30px">
+    <div class="sol"><span class="tier">Cheapest</span><h3 style="margin-top:14px">① Free-Cloud Orchestrator</h3>
+      <div class="price">$3<span> /mo</span></div><div class="sub">$0–$5 · free tiers + BYOK</div>
+      <p style="font-size:14px;color:var(--gray);margin:8px 0 0">Orchestrate free cloud APIs (Groq, HF, Cloudflare). Heavy users bring their own key.</p>
+      <ul><li class="pro">Almost free; zero infra</li><li class="pro">Very fast (Groq LPU)</li><li class="con">Depends on 3rd-party quotas</li><li class="con">Audio leaves device</li></ul>
+      <div class="best"><b>Best for:</b> launching the MVP fast on a tiny budget.</div></div>
+    <div class="sol"><span class="tier">Budget · Private</span><h3 style="margin-top:14px">② CPU Self-Host</h3>
+      <div class="price">$12<span> /mo</span></div><div class="sub">$5–$20 · one small VPS</div>
+      <p style="font-size:14px;color:var(--gray);margin:8px 0 0">faster-whisper INT8 / Vosk / SenseVoice on a CPU VPS. No keys, no quotas.</p>
+      <ul><li class="pro">Fully open-source; no shared key</li><li class="pro">Audio stays private</li><li class="pro">Predictable flat cost</li><li class="con">Slower (CPU)</li></ul>
+      <div class="best"><b>Best for:</b> privacy-first, moderate traffic.</div></div>
+    <div class="sol recommended"><div class="ribbon">BEST FIT</div><span class="tier gold">Intermediate</span><h3 style="margin-top:14px">③ Hybrid Smart-Router</h3>
+      <div class="price">$25<span> /mo</span></div><div class="sub">$15–$40 · self-host + cloud burst</div>
+      <p style="font-size:14px;color:var(--gray);margin:8px 0 0">Self-hosted default; bursts to cloud / serverless GPU for spikes. BYOK supported.</p>
+      <ul><li class="pro">Best balance of cost / speed</li><li class="pro">Graceful scaling, strong uptime</li><li class="pro">No shared key; private default</li><li class="con">More complexity</li></ul>
+      <div class="best"><b>Best for:</b> the recommended production path.</div></div>
+    <div class="sol"><span class="tier">Fastest · Scale</span><h3 style="margin-top:14px">④ GPU Powerhouse</h3>
+      <div class="price">$120<span> /mo</span></div><div class="sub">$50–$300 · or serverless</div>
+      <p style="font-size:14px;color:var(--gray);margin:8px 0 0">Dedicated/serverless GPU running Whisper large-v3 / Qwen3-ASR at real-time.</p>
+      <ul><li class="pro">Fastest + most accurate</li><li class="pro">Real-time streaming, high concurrency</li><li class="con">Highest cost; ops</li><li class="con">Idle GPU cost</li></ul>
+      <div class="best"><b>Best for:</b> scale &amp; real-time apps.</div></div>
+  </div>
+</div></section>
+<div class="toast" id="toast"></div>
+<script src="../assets/app.js"></script>
+</body>
+</html>

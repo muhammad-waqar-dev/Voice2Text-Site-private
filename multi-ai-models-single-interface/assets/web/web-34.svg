@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Usage">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a64bff" stop-opacity=".45"/><stop offset="1" stop-color="#a64bff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/app/usage</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+
+  <!-- App top bar -->
+  <rect x="10" y="40" width="620" height="44" rx="8" fill="#14131d"/>
+  <rect x="10" y="76" width="620" height="8" fill="#14131d"/>
+  <circle cx="36" cy="62" r="12" fill="url(#g)"/>
+  <path d="M36 56 v12 M31 59 v6 M41 59 v6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="56" y="66" font-size="14" font-weight="700" fill="#f4f3fa">Voice2Text</text>
+  <text x="430" y="66" font-size="11" fill="#9b98ad">Transcribe</text>
+  <text x="510" y="66" font-size="11" fill="#b794ff" font-weight="600">Usage</text>
+  <circle cx="610" cy="62" r="11" fill="#1a1825" stroke="#2c2940"/>
+  <text x="610" y="66" font-size="9.5" fill="#b794ff" text-anchor="middle">WA</text>
+
+  <text x="24" y="108" font-size="16" font-weight="700" fill="#f4f3fa">Usage</text>
+
+  <!-- 4 stat cards -->
+  <rect x="22" y="118" width="146" height="58" rx="10" fill="#16151f" stroke="#252333"/>
+  <text x="36" y="140" font-size="9.5" fill="#7c788f">Hours</text>
+  <text x="36" y="162" font-size="20" font-weight="700" fill="#b794ff">2.4</text>
+
+  <rect x="176" y="118" width="146" height="58" rx="10" fill="#16151f" stroke="#252333"/>
+  <text x="190" y="140" font-size="9.5" fill="#7c788f">Files</text>
+  <text x="190" y="162" font-size="20" font-weight="700" fill="#ff7ab8">18</text>
+
+  <rect x="330" y="118" width="146" height="58" rx="10" fill="#16151f" stroke="#252333"/>
+  <text x="344" y="140" font-size="9.5" fill="#7c788f">Languages</text>
+  <text x="344" y="162" font-size="20" font-weight="700" fill="#2dd4bf">4</text>
+
+  <rect x="484" y="118" width="146" height="58" rx="10" fill="#16151f" stroke="#252333"/>
+  <text x="498" y="140" font-size="9.5" fill="#7c788f">Models</text>
+  <text x="498" y="162" font-size="20" font-weight="700" fill="#4ade80">5</text>
+
+  <!-- Transcription over time chart -->
+  <rect x="22" y="186" width="370" height="208" rx="10" fill="#16151f" stroke="#252333"/>
+  <text x="38" y="208" font-size="12" font-weight="600" fill="#f4f3fa">Transcription over time</text>
+  <!-- grid -->
+  <line x1="44" y1="232" x2="372" y2="232" stroke="#252333"/>
+  <line x1="44" y1="272" x2="372" y2="272" stroke="#252333"/>
+  <line x1="44" y1="312" x2="372" y2="312" stroke="#252333"/>
+  <line x1="44" y1="352" x2="372" y2="352" stroke="#252333"/>
+  <!-- area -->
+  <path d="M48 340 L100 320 L152 300 L204 312 L256 268 L308 250 L362 230 L362 360 L48 360 Z" fill="url(#area)"/>
+  <!-- polyline -->
+  <polyline points="48,340 100,320 152,300 204,312 256,268 308,250 362,230" fill="none" stroke="url(#g)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="362" cy="230" r="3.5" fill="#ff7ab8"/>
+  <text x="46" y="378" font-size="8.5" fill="#7c788f">Mon</text>
+  <text x="190" y="378" font-size="8.5" fill="#7c788f">Thu</text>
+  <text x="340" y="378" font-size="8.5" fill="#7c788f">Sun</text>
+
+  <!-- By model bar chart -->
+  <rect x="400" y="186" width="230" height="208" rx="10" fill="#16151f" stroke="#252333"/>
+  <text x="416" y="208" font-size="12" font-weight="600" fill="#f4f3fa">By model</text>
+
+  <text x="416" y="236" font-size="9.5" fill="#9b98ad">Whisper</text>
+  <rect x="416" y="240" width="196" height="12" rx="6" fill="#252333"/>
+  <rect x="416" y="240" width="180" height="12" rx="6" fill="url(#g)"/>
+
+  <text x="416" y="276" font-size="9.5" fill="#9b98ad">SenseVoice</text>
+  <rect x="416" y="280" width="196" height="12" rx="6" fill="#252333"/>
+  <rect x="416" y="280" width="132" height="12" rx="6" fill="url(#g)"/>
+
+  <text x="416" y="316" font-size="9.5" fill="#9b98ad">Kotoba</text>
+  <rect x="416" y="320" width="196" height="12" rx="6" fill="#252333"/>
+  <rect x="416" y="320" width="84" height="12" rx="6" fill="url(#g)"/>
+
+  <text x="416" y="356" font-size="9.5" fill="#9b98ad">Qwen3-ASR</text>
+  <rect x="416" y="360" width="196" height="12" rx="6" fill="#252333"/>
+  <rect x="416" y="360" width="54" height="12" rx="6" fill="url(#g)"/>
+</svg>
