@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Recording">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/app</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <!-- CONTENT within x 22..628, y 52..402 -->
+  <!-- top bar -->
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)"/><rect x="41" y="62" width="6" height="9" rx="3" fill="#fff"/>
+  <text x="62" y="73" font-size="15" font-weight="800" fill="#f4f3fa">Voice<tspan fill="#ff7ab8">2</tspan>Text</text>
+  <text x="300" y="73" font-size="12" font-weight="600" fill="#cfcde0">Recording</text>
+  <!-- model chip + lang chip at right -->
+  <rect x="470" y="60" width="92" height="22" rx="11" fill="#1a1825" stroke="#2c2940"/>
+  <text x="516" y="75" font-size="10" font-weight="600" fill="#cfcde0" text-anchor="middle">Whisper ▾</text>
+  <rect x="570" y="60" width="56" height="22" rx="11" fill="#1a1825" stroke="#2c2940"/>
+  <text x="598" y="75" font-size="10" font-weight="600" fill="#cfcde0" text-anchor="middle">🇯🇵 JP ▾</text>
+  <line x1="10" y1="94" x2="630" y2="94" stroke="#252333"/>
+  <!-- LEFT recording card -->
+  <rect x="32" y="108" width="360" height="288" rx="16" fill="#16151f" stroke="#252333"/>
+  <text x="52" y="138" font-size="14" font-weight="800" fill="#f4f3fa">Recording</text>
+  <!-- live pill -->
+  <rect x="320" y="124" width="56" height="20" rx="10" fill="#2a1620" stroke="#ff5c79"/>
+  <circle cx="334" cy="134" r="4" fill="#ff5c79"/>
+  <text x="352" y="138" font-size="9.5" font-weight="700" fill="#ff5c79" text-anchor="middle">live</text>
+  <!-- glow behind waveform -->
+  <ellipse cx="212" cy="210" rx="170" ry="70" fill="url(#glow)"/>
+  <!-- waveform vertical rounded rects -->
+  <rect x="60" y="195" width="7" height="30" rx="3.5" fill="#43405a"/>
+  <rect x="73" y="183" width="7" height="54" rx="3.5" fill="#43405a"/>
+  <rect x="86" y="170" width="7" height="80" rx="3.5" fill="url(#g)"/>
+  <rect x="99" y="188" width="7" height="44" rx="3.5" fill="url(#g)"/>
+  <rect x="112" y="160" width="7" height="100" rx="3.5" fill="url(#g)"/>
+  <rect x="125" y="200" width="7" height="20" rx="3.5" fill="#43405a"/>
+  <rect x="138" y="175" width="7" height="70" rx="3.5" fill="url(#g)"/>
+  <rect x="151" y="190" width="7" height="40" rx="3.5" fill="#43405a"/>
+  <rect x="164" y="155" width="7" height="110" rx="3.5" fill="url(#g)"/>
+  <rect x="177" y="185" width="7" height="50" rx="3.5" fill="url(#g)"/>
+  <rect x="190" y="172" width="7" height="76" rx="3.5" fill="url(#g)"/>
+  <rect x="203" y="198" width="7" height="24" rx="3.5" fill="#43405a"/>
+  <rect x="216" y="165" width="7" height="90" rx="3.5" fill="url(#g)"/>
+  <rect x="229" y="188" width="7" height="44" rx="3.5" fill="url(#g)"/>
+  <rect x="242" y="180" width="7" height="60" rx="3.5" fill="#43405a"/>
+  <rect x="255" y="158" width="7" height="104" rx="3.5" fill="url(#g)"/>
+  <rect x="268" y="192" width="7" height="36" rx="3.5" fill="#43405a"/>
+  <rect x="281" y="178" width="7" height="64" rx="3.5" fill="url(#g)"/>
+  <rect x="294" y="200" width="7" height="20" rx="3.5" fill="#43405a"/>
+  <rect x="307" y="186" width="7" height="48" rx="3.5" fill="#43405a"/>
+  <rect x="320" y="195" width="7" height="30" rx="3.5" fill="#43405a"/>
+  <rect x="333" y="205" width="7" height="14" rx="3.5" fill="#43405a"/>
+  <rect x="346" y="200" width="7" height="22" rx="3.5" fill="#43405a"/>
+  <!-- timer -->
+  <text x="212" y="296" font-size="34" font-weight="800" fill="#f4f3fa" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif">01:24</text>
+  <!-- round controls: pause (gradient) + stop (ghost) -->
+  <circle cx="180" cy="350" r="26" fill="url(#g)"/>
+  <rect x="172" y="340" width="6" height="20" rx="2" fill="#fff"/><rect x="182" y="340" width="6" height="20" rx="2" fill="#fff"/>
+  <circle cx="252" cy="350" r="26" fill="#1a1825" stroke="#2c2940"/>
+  <rect x="242" y="340" width="20" height="20" rx="4" fill="#ff5c79"/>
+  <!-- RIGHT live transcript card -->
+  <rect x="404" y="108" width="214" height="288" rx="16" fill="#16151f" stroke="#252333"/>
+  <text x="424" y="138" font-size="13" font-weight="700" fill="#f4f3fa">Live transcript</text>
+  <circle cx="600" cy="133" r="4" fill="#4ade80"/>
+  <!-- gray text-bar lines, some gradient highlighted -->
+  <rect x="424" y="156" width="170" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="424" y="172" width="150" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="424" y="188" width="120" height="9" rx="4" fill="url(#g)"/>
+  <rect x="424" y="204" width="174" height="9" rx="4" fill="#43405a"/>
+  <rect x="424" y="220" width="140" height="9" rx="4" fill="#43405a"/>
+  <rect x="424" y="236" width="160" height="9" rx="4" fill="url(#g)"/>
+  <rect x="424" y="252" width="110" height="9" rx="4" fill="#43405a"/>
+  <rect x="424" y="268" width="168" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="424" y="284" width="134" height="9" rx="4" fill="#43405a"/>
+  <rect x="424" y="300" width="152" height="9" rx="4" fill="url(#g)"/>
+  <rect x="424" y="316" width="118" height="9" rx="4" fill="#43405a"/>
+  <rect x="424" y="332" width="164" height="9" rx="4" fill="#43405a"/>
+  <!-- caret -->
+  <rect x="546" y="348" width="2" height="12" rx="1" fill="#b794ff"/>
+  <rect x="424" y="348" width="118" height="9" rx="4" fill="#cfcde0"/>
+</svg>

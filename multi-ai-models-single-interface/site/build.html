@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — What we're building</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<nav><div class="wrap">
+  <a href="index.html" aria-label="Home"><img class="logo" src="assets/logo.svg" alt="Voice2Text" /></a>
+  <div class="links">
+    <a href="index.html">Home</a>
+    <a href="index.html#solutions">Solutions</a>
+    <a href="index.html#preview">App preview</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="waitlist.html" class="btn join">🚀 Join <span class="arr" aria-hidden="true">→</span></a>
+  </div>
+</div></nav>
+
+<section id="build"><div class="wrap reveal">
+  <div class="eyebrow">The vision</div>
+  <h2>What we're building</h2>
+  <p class="lead">A public, free voice-to-text app for <b>web + mobile</b>, powered by <b>multiple open-source AI models</b> — not just one. Users switch models freely, and the app keeps working even when an individual model fails or hits its quota. Next: React web + Flutter mobile on a Python backend.</p>
+  <div class="grid g3" style="margin-top:30px">
+    <div class="card"><div class="ico">🎙️</div><h3>Record or upload</h3><p>Speak in-app or upload audio. We normalize to 16 kHz mono, chunk long files, and transcribe.</p></div>
+    <div class="card"><div class="ico">🔀</div><h3>Pick any model</h3><p>A clean picker of models with languages, speed and "offline?" tags. Choose what fits your language.</p></div>
+    <div class="card"><div class="ico">🛟</div><h3>Never breaks</h3><p>If your model is down or over quota, the orchestrator falls back to the next best one — transparently.</p></div>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <div class="brand"><img src="assets/logo-mark.svg" alt="" /><b>Voice<span class="grad">2</span>Text</b></div>
+  <p>Many AI models, one interface — free, open-source voice-to-text.</p>
+  <p class="note"><a href="index.html">Home</a> · <a href="waitlist.html">Waitlist</a> · <a href="privacy.html">Privacy</a></p>
+</div></footer>
+<div class="toast" id="toast"></div>
+<script src="assets/validate.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Export">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT -->
+  <text x="22" y="92" font-size="20" font-weight="700" fill="#f4f3fa">Export transcript</text>
+  <text x="22" y="112" font-size="11" fill="#9b98ad">Choose a file format</text>
+
+  <!-- Option 1: Plain text (selected) -->
+  <rect x="22" y="128" width="256" height="62" rx="15" fill="#1a1825" stroke="#7c5cff" stroke-width="1.5"/>
+  <text x="38" y="155" font-size="13" font-weight="700" fill="#f4f3fa">Plain text — .txt</text>
+  <text x="38" y="174" font-size="10.5" fill="#9b98ad">Clean text, no timestamps</text>
+  <circle cx="256" cy="159" r="11" fill="url(#g)"/>
+  <path d="M251 159 l3.5 3.5 l6-7" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Option 2: Subtitles -->
+  <rect x="22" y="200" width="256" height="62" rx="15" fill="#16151f" stroke="#252333" stroke-width="1.5"/>
+  <text x="38" y="227" font-size="13" font-weight="700" fill="#f4f3fa">Subtitles — .srt</text>
+  <text x="38" y="246" font-size="10.5" fill="#9b98ad">Timed captions for video</text>
+  <circle cx="256" cy="231" r="11" fill="none" stroke="#43405a" stroke-width="2"/>
+
+  <!-- Option 3: WebVTT -->
+  <rect x="22" y="272" width="256" height="62" rx="15" fill="#16151f" stroke="#252333" stroke-width="1.5"/>
+  <text x="38" y="299" font-size="13" font-weight="700" fill="#f4f3fa">WebVTT — .vtt</text>
+  <text x="38" y="318" font-size="10.5" fill="#9b98ad">Web video captions</text>
+  <circle cx="256" cy="303" r="11" fill="none" stroke="#43405a" stroke-width="2"/>
+
+  <!-- Option 4: Word document -->
+  <rect x="22" y="344" width="256" height="62" rx="15" fill="#16151f" stroke="#252333" stroke-width="1.5"/>
+  <text x="38" y="371" font-size="13" font-weight="700" fill="#f4f3fa">Word document — .docx</text>
+  <text x="38" y="390" font-size="10.5" fill="#9b98ad">Formatted editable doc</text>
+  <circle cx="256" cy="375" r="11" fill="none" stroke="#43405a" stroke-width="2"/>
+
+  <!-- Export button -->
+  <rect x="22" y="520" width="256" height="50" rx="12" fill="url(#g)"/>
+  <text x="150" y="551" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Export</text>
+</svg>

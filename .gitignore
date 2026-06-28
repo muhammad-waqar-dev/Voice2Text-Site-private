@@ -155,3 +155,20 @@ vosk-model-*/
 tmp/
 temp/
 uploads/
+
+# ==========================================================================
+# Editor / local history / misc
+# ==========================================================================
+.history/
+*.code-workspace
+*.bak
+
+# ==========================================================================
+# Site & README images are intentionally TRACKED — do NOT ignore:
+#   logo.svg, logo-mark.svg, favicon.svg, og-image.svg, mobile/*.svg, web/*.svg,
+#   and the README screenshot multi-ai-models-single-interface/**/assets/app.PNG
+# (Only AI model weights / audio media above stay ignored.)
+# The two deploy folders (public-mvp-site/ and private-mvp-site/) and their
+# bundled assets/ ARE committed — each site is self-contained for deployment.
+# ==========================================================================
+!**/assets/app.PNG

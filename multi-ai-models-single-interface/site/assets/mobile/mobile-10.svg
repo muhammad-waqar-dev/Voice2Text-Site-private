@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Onboarding 3">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT -->
+  <circle cx="150" cy="185" r="110" fill="url(#glow)"/>
+  <circle cx="150" cy="185" r="56" fill="url(#g)"/>
+  <!-- shield with lock -->
+  <path d="M150 152 l26 10 v18 c0 22 -14 33 -26 39 c-12 -6 -26 -17 -26 -39 v-18 z" fill="#0f0e17" opacity=".25"/>
+  <path d="M150 154 l22 8 v16 c0 18 -12 28 -22 33 c-10 -5 -22 -15 -22 -33 v-16 z" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="141" y="183" width="18" height="15" rx="3" fill="#fff"/>
+  <path d="M144 183 v-4 a6 6 0 0 1 12 0 v4" fill="none" stroke="#fff" stroke-width="2.5"/>
+  <text x="150" y="320" font-size="24" font-weight="800" fill="#f4f3fa" text-anchor="middle">Private &amp; offline.</text>
+  <text x="150" y="348" font-size="12.5" fill="#9b98ad" text-anchor="middle">Runs on-device. Your audio</text>
+  <text x="150" y="366" font-size="12.5" fill="#9b98ad" text-anchor="middle">never leaves your phone.</text>
+  <!-- dots -->
+  <circle cx="128" cy="472" r="4" fill="#43405a"/>
+  <circle cx="144" cy="472" r="4" fill="#43405a"/>
+  <rect x="156" y="468" width="26" height="8" rx="4" fill="url(#g)"/>
+  <!-- button -->
+  <rect x="40" y="500" width="220" height="46" rx="12" fill="url(#g)"/>
+  <text x="150" y="528" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Get started</text>
+</svg>

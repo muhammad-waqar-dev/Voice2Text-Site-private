@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — App preview</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<section id="preview"><div class="wrap reveal">
+  <div class="eyebrow">Designed, not just described</div>
+  <h2>App preview</h2>
+  <p class="lead">Mockups of the planned mobile &amp; desktop experience — <b>36 screens each</b>, the full journey end-to-end. Slide to explore. (Concept designs; the real apps come next on a Python backend.)</p>
+  <div class="tabs">
+    <button id="tabM" class="on" onclick="showTab('mobile')">📱 Mobile app</button>
+    <button id="tabW" onclick="showTab('web')">🖥️ Desktop app</button>
+  </div>
+  <div class="gallery-wrap">
+    <button class="gal-nav gal-prev" onclick="galSlide(-1)" aria-label="Previous screens">‹</button>
+    <div id="galM" class="gallery mobiles"></div>
+    <div id="galW" class="gallery webs hidden"></div>
+    <button class="gal-nav gal-next" onclick="galSlide(1)" aria-label="Next screens">›</button>
+  </div>
+</div></section>
+<div class="toast" id="toast"></div>
+<script src="assets/validate.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

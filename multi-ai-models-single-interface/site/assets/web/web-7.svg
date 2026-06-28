@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Splash">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <!-- CONTENT within x 22..628, y 52..402 -->
+  <circle cx="320" cy="200" r="170" fill="url(#glow)"/>
+  <rect x="280" y="120" width="80" height="80" rx="22" fill="url(#g)"/>
+  <rect x="307" y="138" width="26" height="36" rx="13" fill="#fff"/>
+  <path d="M300 168 a20 20 0 0 0 40 0" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="318" y="188" width="4" height="12" rx="2" fill="#fff"/>
+  <rect x="310" y="200" width="20" height="4" rx="2" fill="#fff"/>
+  <text x="320" y="252" text-anchor="middle" font-size="30" font-weight="800" fill="#f4f3fa">Voice<tspan fill="#ff7ab8">2</tspan>Text</text>
+  <text x="320" y="280" text-anchor="middle" font-size="13" fill="#9b98ad">Many models · one interface</text>
+  <rect x="240" y="320" width="160" height="6" rx="3" fill="#1a1825"/>
+  <rect x="240" y="320" width="96" height="6" rx="3" fill="url(#g)"/>
+</svg>

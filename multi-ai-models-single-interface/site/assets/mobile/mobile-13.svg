@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Email sign in">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT: keep within x 22..278, y 60..575 -->
+
+  <!-- brand glow + mark -->
+  <ellipse cx="150" cy="92" rx="90" ry="60" fill="url(#glow)" opacity=".55"/>
+  <circle cx="150" cy="92" r="22" fill="url(#g)"/>
+  <text x="150" y="99" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">V2T</text>
+
+  <!-- heading -->
+  <text x="32" y="152" font-size="22" font-weight="700" fill="#f4f3fa">Sign in</text>
+  <text x="32" y="174" font-size="11" fill="#9b98ad">Welcome back to Voice2Text</text>
+
+  <!-- Email field -->
+  <text x="32" y="206" font-size="11" font-weight="600" fill="#9b98ad">Email</text>
+  <rect x="30" y="214" width="240" height="42" rx="12" fill="#16151f" stroke="#252333"/>
+  <text x="44" y="240" font-size="12" fill="#7c788f">you@example.com</text>
+
+  <!-- Password field -->
+  <text x="32" y="284" font-size="11" font-weight="600" fill="#9b98ad">Password</text>
+  <rect x="30" y="292" width="240" height="42" rx="12" fill="#16151f" stroke="#252333"/>
+  <text x="44" y="320" font-size="16" fill="#f4f3fa" letter-spacing="2">•••••••••</text>
+  <!-- eye icon -->
+  <path d="M236 313 q9 -8 18 0 q-9 8 -18 0 Z" fill="none" stroke="#9b98ad" stroke-width="1.6"/>
+  <circle cx="245" cy="313" r="2.4" fill="#9b98ad"/>
+
+  <!-- primary button -->
+  <rect x="30" y="356" width="240" height="46" rx="12" fill="url(#g)"/>
+  <text x="150" y="384" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">Sign in</text>
+
+  <!-- forgot link -->
+  <text x="150" y="424" font-size="11" fill="#9b98ad" text-anchor="middle">Forgot password?</text>
+
+  <!-- divider -->
+  <line x1="40" y1="454" x2="135" y2="454" stroke="#252333"/>
+  <line x1="165" y1="454" x2="260" y2="454" stroke="#252333"/>
+  <text x="150" y="458" font-size="10" fill="#7c788f" text-anchor="middle">or</text>
+
+  <!-- social buttons row -->
+  <rect x="30" y="478" width="114" height="44" rx="12" fill="#1a1825" stroke="#2c2940"/>
+  <text x="56" y="505" font-size="14" font-weight="700" fill="#f4f3fa">G</text>
+  <text x="74" y="505" font-size="11" fill="#cfcde0">Google</text>
+
+  <rect x="156" y="478" width="114" height="44" rx="12" fill="#1a1825" stroke="#2c2940"/>
+  <text x="182" y="505" font-size="14" fill="#f4f3fa"></text>
+  <text x="200" y="505" font-size="11" fill="#cfcde0">Apple</text>
+
+  <text x="150" y="556" font-size="10" fill="#7c788f" text-anchor="middle">New here?  Create an account</text>
+</svg>

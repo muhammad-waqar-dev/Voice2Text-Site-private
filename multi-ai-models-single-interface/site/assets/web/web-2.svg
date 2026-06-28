@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Recorder">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient></defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="320" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/record</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)"/><rect x="41" y="62" width="6" height="9" rx="3" fill="#fff"/>
+  <text x="62" y="73" font-size="15" font-weight="800" fill="#f4f3fa">Voice<tspan fill="#ff7ab8">2</tspan>Text</text>
+  <rect x="470" y="58" width="68" height="22" rx="11" fill="#1a1825" stroke="#2c2940"/><text x="504" y="73" font-size="10.5" fill="#cfcde0" text-anchor="middle">Whisper ▾</text>
+  <rect x="546" y="58" width="66" height="22" rx="11" fill="#1a1825" stroke="#2c2940"/><text x="579" y="73" font-size="10.5" fill="#cfcde0" text-anchor="middle">🇯🇵 JP ▾</text>
+  <line x1="10" y1="94" x2="630" y2="94" stroke="#252333"/>
+  <rect x="30" y="110" width="340" height="276" rx="14" fill="#16151f" stroke="#252333"/>
+  <text x="50" y="138" font-size="13" font-weight="700" fill="#f4f3fa">Recording</text><circle cx="120" cy="134" r="4" fill="#ff5c79"/><text x="132" y="138" font-size="11" fill="#ff8aa0">live</text>
+  <g fill="url(#wave)"><rect x="50" y="200" width="6" height="30" rx="3"/><rect x="62" y="182" width="6" height="66" rx="3"/><rect x="74" y="208" width="6" height="14" rx="3"/><rect x="86" y="172" width="6" height="86" rx="3"/><rect x="98" y="196" width="6" height="38" rx="3"/><rect x="110" y="184" width="6" height="62" rx="3"/><rect x="122" y="204" width="6" height="22" rx="3"/><rect x="134" y="178" width="6" height="74" rx="3"/><rect x="146" y="200" width="6" height="30" rx="3"/><rect x="158" y="188" width="6" height="54" rx="3"/><rect x="170" y="206" width="6" height="18" rx="3"/><rect x="182" y="182" width="6" height="66" rx="3"/><rect x="194" y="200" width="6" height="30" rx="3"/><rect x="206" y="190" width="6" height="50" rx="3"/><rect x="218" y="206" width="6" height="18" rx="3"/><rect x="230" y="180" width="6" height="70" rx="3"/><rect x="242" y="200" width="6" height="30" rx="3"/><rect x="254" y="192" width="6" height="46" rx="3"/><rect x="266" y="206" width="6" height="18" rx="3"/><rect x="278" y="186" width="6" height="58" rx="3"/><rect x="290" y="202" width="6" height="26" rx="3"/><rect x="302" y="192" width="6" height="46" rx="3"/><rect x="314" y="206" width="6" height="18" rx="3"/><rect x="326" y="198" width="6" height="34" rx="3"/><rect x="338" y="204" width="6" height="22" rx="3"/></g>
+  <text x="200" y="300" font-size="26" font-weight="800" fill="#f4f3fa" text-anchor="middle">01:24</text>
+  <circle cx="170" cy="348" r="22" fill="#1a1825" stroke="#2c2940"/><rect x="164" y="342" width="5" height="12" fill="#f4f3fa"/><rect x="172" y="342" width="5" height="12" fill="#f4f3fa"/>
+  <circle cx="230" cy="348" r="22" fill="url(#g)"/><rect x="223" y="341" width="14" height="14" rx="2" fill="#fff"/>
+  <rect x="386" y="110" width="224" height="276" rx="14" fill="#16151f" stroke="#252333"/>
+  <text x="404" y="138" font-size="13" font-weight="700" fill="#f4f3fa">Live transcript</text>
+  <g fill="#cfcde0"><rect x="404" y="158" width="180" height="8" rx="4"/><rect x="404" y="174" width="190" height="8" rx="4"/><rect x="404" y="190" width="150" height="8" rx="4"/></g>
+  <rect x="404" y="212" width="54" height="8" rx="4" fill="url(#g)"/>
+  <g fill="#cfcde0"><rect x="404" y="230" width="186" height="8" rx="4"/><rect x="404" y="246" width="170" height="8" rx="4"/><rect x="404" y="262" width="190" height="8" rx="4"/><rect x="404" y="278" width="120" height="8" rx="4"/></g>
+  <g fill="#43405a"><rect x="404" y="300" width="186" height="8" rx="4"/><rect x="404" y="316" width="140" height="8" rx="4"/></g>
+  <text x="404" y="360" font-size="10.5" fill="#9b98ad">Auto-saving… · stays on your server</text>
+</svg>

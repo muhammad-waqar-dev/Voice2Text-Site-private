@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — Features</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<section id="features" class="soft"><div class="wrap reveal">
+  <div class="eyebrow">At a glance</div>
+  <h2>Features &amp; how we achieve them</h2>
+  <p class="lead">What the app does, what it means, how it's built, and when it lands.</p>
+  <div class="tablewrap" style="margin-top:24px">
+    <table>
+      <thead><tr><th style="width:22%">Feature</th><th style="width:30%">What it means</th><th>How we achieve it</th><th style="width:12%">Stage</th></tr></thead>
+      <tbody>
+        <tr><td class="feat">Multi-language</td><td>Transcribe 99+ languages, CN/JP first-class</td><td>Whisper large-v3 default + SenseVoice (CN) / Kotoba (JP) routing</td><td><span class="stage s-mvp">MVP</span></td></tr>
+        <tr><td class="feat">Switch models</td><td>User chooses any model, any time</td><td>Model registry behind one engine interface (Concept A)</td><td><span class="stage s-mvp">MVP</span></td></tr>
+        <tr><td class="feat">Auto-failover</td><td>Keeps working when a model dies / hits quota</td><td>Orchestrator: health checks + fallback chains (LiteLLM/Portkey)</td><td><span class="stage s-v1">v1</span></td></tr>
+        <tr><td class="feat">No shared key</td><td>Public-safe, no quota burn or ToS ban</td><td>Self-host models + per-user limits + optional BYOK</td><td><span class="stage s-mvp">MVP</span></td></tr>
+        <tr><td class="feat">Offline / on-device</td><td>Works with no network; audio never leaves device</td><td>Vosk / Moonshine on mobile (Flutter/RN)</td><td><span class="stage s-later">Later</span></td></tr>
+        <tr><td class="feat">Privacy</td><td>Sensitive audio stays on your infra</td><td>Self-hosted inference; consent + retention controls</td><td><span class="stage s-v1">v1</span></td></tr>
+        <tr><td class="feat">Export</td><td>Save transcripts in standard formats</td><td>.txt / .srt / .vtt with word-level timestamps</td><td><span class="stage s-v1">v1</span></td></tr>
+        <tr><td class="feat">Web + Mobile</td><td>One backend, two clients</td><td>React web + Flutter mobile + Python backend</td><td><span class="stage s-later">Later</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div></section>
+<div class="toast" id="toast"></div>
+<script src="assets/validate.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

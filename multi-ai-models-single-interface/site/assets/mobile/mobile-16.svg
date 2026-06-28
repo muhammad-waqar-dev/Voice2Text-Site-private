@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Transcript">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT: keep within x 22..278, y 60..575 -->
+
+  <!-- header -->
+  <text x="28" y="80" font-size="18" font-weight="700" fill="#f4f3fa">‹ Transcript</text>
+  <text x="32" y="102" font-size="11" fill="#9b98ad">Whisper · 🇬🇧 English · 2:14</text>
+  <line x1="22" y1="116" x2="278" y2="116" stroke="#252333"/>
+
+  <!-- paragraph 1 -->
+  <rect x="32" y="132" width="44" height="18" rx="9" fill="#2c2940"/>
+  <text x="54" y="145" font-size="10" font-weight="700" fill="#b794ff" text-anchor="middle">00:00</text>
+  <rect x="32" y="158" width="236" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="172" width="222" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="186" width="160" height="9" rx="4" fill="#cfcde0"/>
+
+  <!-- paragraph 2 -->
+  <rect x="32" y="216" width="44" height="18" rx="9" fill="#2c2940"/>
+  <text x="54" y="229" font-size="10" font-weight="700" fill="#b794ff" text-anchor="middle">00:18</text>
+  <rect x="32" y="242" width="236" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="256" width="210" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="270" width="236" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="284" width="128" height="9" rx="4" fill="#cfcde0"/>
+
+  <!-- paragraph 3 -->
+  <rect x="32" y="314" width="44" height="18" rx="9" fill="#2c2940"/>
+  <text x="54" y="327" font-size="10" font-weight="700" fill="#b794ff" text-anchor="middle">01:02</text>
+  <rect x="32" y="340" width="228" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="354" width="236" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="368" width="176" height="9" rx="4" fill="#cfcde0"/>
+
+  <!-- paragraph 4 -->
+  <rect x="32" y="398" width="44" height="18" rx="9" fill="#2c2940"/>
+  <text x="54" y="411" font-size="10" font-weight="700" fill="#b794ff" text-anchor="middle">01:41</text>
+  <rect x="32" y="424" width="236" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="438" width="196" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="452" width="236" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="32" y="466" width="104" height="9" rx="4" fill="#cfcde0"/>
+
+  <!-- paragraph 5 (fading) -->
+  <rect x="32" y="496" width="44" height="18" rx="9" fill="#2c2940"/>
+  <text x="54" y="509" font-size="10" font-weight="700" fill="#b794ff" text-anchor="middle">02:03</text>
+  <rect x="32" y="522" width="220" height="9" rx="4" fill="#43405a"/>
+  <rect x="32" y="536" width="150" height="9" rx="4" fill="#43405a"/>
+
+  <!-- bottom action bar -->
+  <rect x="30" y="558" width="116" height="34" rx="12" fill="#1a1825" stroke="#2c2940"/>
+  <text x="88" y="580" font-size="11" font-weight="600" fill="#cfcde0" text-anchor="middle">Copy</text>
+  <rect x="154" y="558" width="116" height="34" rx="12" fill="url(#g)"/>
+  <text x="212" y="580" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">Export</text>
+</svg>

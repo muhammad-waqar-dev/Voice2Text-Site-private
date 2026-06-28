@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Transcript detail">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/app</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+
+  <!-- Top bar -->
+  <circle cx="32" cy="72" r="11" fill="url(#g)"/><text x="32" y="76" font-size="11" fill="#f4f3fa" text-anchor="middle">V</text>
+  <text x="52" y="76" font-size="13" fill="#f4f3fa" font-weight="600">Voice2Text</text>
+  <text x="500" y="76" font-size="11" fill="#9b98ad">🕘 History</text>
+  <circle cx="606" cy="72" r="13" fill="#1a1825" stroke="#2c2940"/><text x="606" y="76" font-size="10" fill="#b794ff" text-anchor="middle">MW</text>
+  <line x1="10" y1="92" x2="630" y2="92" stroke="#252333"/>
+
+  <!-- LEFT main -->
+  <text x="24" y="120" font-size="17" fill="#f4f3fa" font-weight="700">Interview · final</text>
+  <g font-size="10">
+    <text x="24" y="140" fill="#b794ff">GPT-4o</text>
+    <text x="84" y="140" fill="#9b98ad">·  🇬🇧 EN</text>
+    <text x="148" y="140" fill="#9b98ad">·  28:51</text>
+    <text x="206" y="140" fill="#9b98ad">·  Jun 22, 2026</text>
+  </g>
+
+  <!-- Transcript card -->
+  <rect x="24" y="152" width="392" height="248" rx="12" fill="#16151f" stroke="#252333"/>
+  <g>
+    <circle cx="46" cy="178" r="9" fill="#1a1825"/><text x="46" y="182" font-size="8" fill="#b794ff" text-anchor="middle">S1</text>
+    <rect x="64" y="166" width="120" height="8" rx="4" fill="#43405a"/>
+    <rect x="64" y="180" width="328" height="8" rx="4" fill="#43405a"/>
+    <rect x="64" y="194" width="296" height="8" rx="4" fill="#43405a"/>
+
+    <circle cx="46" cy="232" r="9" fill="#1a1825"/><text x="46" y="236" font-size="8" fill="#ff7ab8" text-anchor="middle">S2</text>
+    <rect x="64" y="220" width="100" height="8" rx="4" fill="#43405a"/>
+    <rect x="64" y="234" width="340" height="8" rx="4" fill="#43405a"/>
+    <rect x="64" y="248" width="270" height="8" rx="4" fill="#43405a"/>
+
+    <circle cx="46" cy="286" r="9" fill="#1a1825"/><text x="46" y="290" font-size="8" fill="#b794ff" text-anchor="middle">S1</text>
+    <rect x="64" y="274" width="140" height="8" rx="4" fill="#43405a"/>
+    <rect x="64" y="288" width="320" height="8" rx="4" fill="#43405a"/>
+    <rect x="64" y="302" width="240" height="8" rx="4" fill="#43405a"/>
+
+    <circle cx="46" cy="340" r="9" fill="#1a1825"/><text x="46" y="344" font-size="8" fill="#ff7ab8" text-anchor="middle">S2</text>
+    <rect x="64" y="328" width="110" height="8" rx="4" fill="#43405a"/>
+    <rect x="64" y="342" width="312" height="8" rx="4" fill="#43405a"/>
+    <rect x="64" y="376" width="200" height="8" rx="4" fill="#43405a"/>
+  </g>
+
+  <!-- RIGHT panel -->
+  <rect x="428" y="106" width="186" height="294" rx="12" fill="#16151f" stroke="#252333"/>
+  <rect x="442" y="120" width="158" height="34" rx="10" fill="url(#g)"/>
+  <text x="521" y="142" font-size="11.5" fill="#ffffff" text-anchor="middle" font-weight="600">▶  Play</text>
+
+  <rect x="442" y="162" width="158" height="30" rx="10" fill="#1a1825" stroke="#2c2940"/>
+  <text x="521" y="181" font-size="11" fill="#f4f3fa" text-anchor="middle">✎  Edit</text>
+  <rect x="442" y="198" width="158" height="30" rx="10" fill="#1a1825" stroke="#2c2940"/>
+  <text x="521" y="217" font-size="11" fill="#f4f3fa" text-anchor="middle">⤓  Export</text>
+  <rect x="442" y="234" width="158" height="30" rx="10" fill="#1a1825" stroke="#2c2940"/>
+  <text x="521" y="253" font-size="11" fill="#f4f3fa" text-anchor="middle">🔗  Share</text>
+  <rect x="442" y="270" width="158" height="30" rx="10" fill="#1a1825" stroke="#ff5c79"/>
+  <text x="521" y="289" font-size="11" fill="#ff5c79" text-anchor="middle">🗑  Delete</text>
+
+  <line x1="442" y1="312" x2="600" y2="312" stroke="#252333"/>
+  <text x="442" y="328" font-size="9.5" fill="#7c788f" font-weight="600">INFO</text>
+  <g font-size="10">
+    <text x="442" y="348" fill="#9b98ad">Created</text><text x="600" y="348" fill="#f4f3fa" text-anchor="end">Jun 22</text>
+    <text x="442" y="368" fill="#9b98ad">Words</text><text x="600" y="368" fill="#f4f3fa" text-anchor="end">4,182</text>
+    <text x="442" y="388" fill="#9b98ad">Speakers</text><text x="600" y="388" fill="#f4f3fa" text-anchor="end">2</text>
+  </g>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Translate">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/app</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <!-- CONTENT within x 22..628, y 52..402 -->
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)"/><rect x="41" y="62" width="6" height="9" rx="3" fill="#fff"/>
+  <text x="62" y="73" font-size="15" font-weight="800" fill="#f4f3fa">Voice<tspan fill="#ff7ab8">2</tspan>Text</text>
+  <text x="300" y="73" font-size="12" font-weight="600" fill="#cfcde0">Translate</text>
+  <line x1="10" y1="94" x2="630" y2="94" stroke="#252333"/>
+
+  <!-- selector pill + translate button -->
+  <rect x="22" y="106" width="170" height="28" rx="14" fill="#16151f" stroke="#2c2940"/>
+  <text x="107" y="124" font-size="12" font-weight="600" fill="#cfcde0" text-anchor="middle">日本語 → English</text>
+  <rect x="528" y="106" width="100" height="28" rx="10" fill="url(#g)"/>
+  <text x="578" y="124" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">Translate</text>
+
+  <!-- LEFT card: original -->
+  <rect x="22" y="146" width="296" height="248" rx="10" fill="#16151f" stroke="#252333"/>
+  <text x="38" y="170" font-size="12" font-weight="700" fill="#f4f3fa">Original · 日本語</text>
+  <line x1="38" y1="180" x2="302" y2="180" stroke="#252333"/>
+  <text x="38" y="206" font-size="14" fill="#f4f3fa">こんにちは、会議の議事録です</text>
+  <rect x="38" y="224" width="264" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="38" y="240" width="264" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="38" y="256" width="200" height="9" rx="4" fill="#43405a"/>
+  <rect x="38" y="280" width="264" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="38" y="296" width="230" height="9" rx="4" fill="#43405a"/>
+  <rect x="38" y="320" width="264" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="38" y="336" width="180" height="9" rx="4" fill="#43405a"/>
+
+  <!-- RIGHT card: translation -->
+  <rect x="332" y="146" width="296" height="248" rx="10" fill="#1a1825" stroke="#252333"/>
+  <text x="348" y="170" font-size="12" font-weight="700" fill="#f4f3fa">Translation · English</text>
+  <line x1="348" y1="180" x2="612" y2="180" stroke="#252333"/>
+  <rect x="348" y="200" width="264" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="348" y="216" width="264" height="9" rx="4" fill="#cfcde0"/>
+  <!-- gradient highlight -->
+  <rect x="348" y="232" width="264" height="9" rx="4" fill="url(#g)"/>
+  <rect x="348" y="248" width="210" height="9" rx="4" fill="#43405a"/>
+  <rect x="348" y="272" width="264" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="348" y="288" width="240" height="9" rx="4" fill="#43405a"/>
+  <rect x="348" y="312" width="264" height="9" rx="4" fill="#cfcde0"/>
+  <rect x="348" y="328" width="190" height="9" rx="4" fill="#43405a"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Onboarding — Welcome">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/welcome</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <!-- CONTENT within x 22..628, y 52..402 -->
+  <!-- dimmed app behind -->
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)" opacity=".4"/>
+  <rect x="68" y="64" width="90" height="8" rx="4" fill="#43405a"/>
+  <rect x="34" y="100" width="260" height="9" rx="4" fill="#43405a"/>
+  <rect x="34" y="120" width="200" height="9" rx="4" fill="#43405a"/>
+  <rect x="34" y="150" width="572" height="9" rx="4" fill="#252333"/>
+  <rect x="34" y="170" width="540" height="9" rx="4" fill="#252333"/>
+  <rect x="34" y="190" width="560" height="9" rx="4" fill="#252333"/>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17" opacity=".68"/>
+  <!-- modal card -->
+  <circle cx="320" cy="150" r="120" fill="url(#glow)"/>
+  <rect x="110" y="78" width="420" height="268" rx="18" fill="#16151f" stroke="#252333"/>
+  <circle cx="320" cy="138" r="50" fill="url(#glow)"/>
+  <rect x="296" y="114" width="48" height="48" rx="14" fill="url(#g)"/>
+  <rect x="312" y="124" width="16" height="22" rx="8" fill="#fff"/>
+  <path d="M307 142 a13 13 0 0 0 26 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="318" y="154" width="4" height="7" rx="2" fill="#fff"/>
+  <text x="320" y="206" text-anchor="middle" font-size="22" font-weight="800" fill="#f4f3fa">Speak. We type.</text>
+  <text x="320" y="232" text-anchor="middle" font-size="12.5" fill="#9b98ad">Turn your voice into clean text in real time.</text>
+  <!-- progress dots -->
+  <rect x="296" y="258" width="24" height="8" rx="4" fill="url(#g)"/>
+  <circle cx="332" cy="262" r="4" fill="#2c2940"/>
+  <circle cx="348" cy="262" r="4" fill="#2c2940"/>
+  <!-- buttons -->
+  <rect x="150" y="288" width="340" height="40" rx="10" fill="url(#g)"/>
+  <text x="320" y="313" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Next</text>
+  <text x="320" y="338" text-anchor="middle" font-size="12" fill="#7c788f">Skip</text>
+</svg>

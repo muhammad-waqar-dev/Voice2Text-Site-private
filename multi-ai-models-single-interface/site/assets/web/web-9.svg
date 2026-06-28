@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Web — Onboarding — Any model">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".4"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="2" y="2" width="636" height="416" rx="14" fill="#14131d" stroke="#2c2940"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5c79"/><circle cx="42" cy="20" r="5" fill="#ffce5c"/><circle cx="60" cy="20" r="5" fill="#4ade80"/>
+  <rect x="120" y="11" width="340" height="18" rx="9" fill="#0f0e17"/><text x="135" y="24" font-size="10.5" fill="#9b98ad">🔒 voice2text.app/welcome</text>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17"/>
+  <!-- CONTENT within x 22..628, y 52..402 -->
+  <rect x="34" y="58" width="20" height="20" rx="6" fill="url(#g)" opacity=".4"/>
+  <rect x="34" y="100" width="260" height="9" rx="4" fill="#43405a"/>
+  <rect x="34" y="150" width="572" height="9" rx="4" fill="#252333"/>
+  <rect x="34" y="170" width="540" height="9" rx="4" fill="#252333"/>
+  <rect x="10" y="40" width="620" height="370" rx="8" fill="#0f0e17" opacity=".68"/>
+  <!-- modal card -->
+  <circle cx="320" cy="150" r="120" fill="url(#glow)"/>
+  <rect x="100" y="74" width="440" height="278" rx="18" fill="#16151f" stroke="#252333"/>
+  <circle cx="320" cy="124" r="44" fill="url(#glow)"/>
+  <rect x="298" y="104" width="44" height="44" rx="13" fill="url(#g)"/>
+  <text x="320" y="133" text-anchor="middle" font-size="20">🌐</text>
+  <text x="320" y="178" text-anchor="middle" font-size="21" font-weight="800" fill="#f4f3fa">Any model. Any language.</text>
+  <text x="320" y="202" text-anchor="middle" font-size="12" fill="#9b98ad">99+ languages — Chinese &amp; Japanese included.</text>
+  <!-- model chips -->
+  <rect x="128" y="222" width="74" height="26" rx="13" fill="#1a1825" stroke="#2c2940"/>
+  <text x="165" y="239" text-anchor="middle" font-size="11" fill="#b794ff">Whisper</text>
+  <rect x="210" y="222" width="108" height="26" rx="13" fill="#1a1825" stroke="#2c2940"/>
+  <text x="264" y="239" text-anchor="middle" font-size="11" fill="#b794ff">SenseVoice 🇨🇳</text>
+  <rect x="326" y="222" width="90" height="26" rx="13" fill="#1a1825" stroke="#2c2940"/>
+  <text x="371" y="239" text-anchor="middle" font-size="11" fill="#b794ff">Kotoba 🇯🇵</text>
+  <rect x="178" y="256" width="98" height="26" rx="13" fill="#1a1825" stroke="#2c2940"/>
+  <text x="227" y="273" text-anchor="middle" font-size="11" fill="#b794ff">Qwen3-ASR</text>
+  <rect x="284" y="256" width="60" height="26" rx="13" fill="#1a1825" stroke="#2c2940"/>
+  <text x="314" y="273" text-anchor="middle" font-size="11" fill="#b794ff">Vosk</text>
+  <!-- progress dots -->
+  <circle cx="304" cy="302" r="4" fill="#2c2940"/>
+  <rect x="316" y="298" width="24" height="8" rx="4" fill="url(#g)"/>
+  <circle cx="352" cy="302" r="4" fill="#2c2940"/>
+  <!-- button -->
+  <rect x="140" y="316" width="360" height="28" rx="10" fill="url(#g)"/>
+  <text x="320" y="335" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">Next</text>
+</svg>

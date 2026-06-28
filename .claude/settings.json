@@ -16,7 +16,8 @@
       "Bash(node --test)",
       "Bash(node -e 'new Function\\(require\\(\"fs\"\\).readFileSync\\(\"assets/app.js\",\"utf8\"\\)\\);console.log\\(\"app.js parses OK\"\\)')",
       "Bash(node -e 'const j=require\\(\"fs\"\\).readFileSync\\(\"assets/app.js\",\"utf8\"\\);[\"function setLoading\",\"function setFieldError\",\"function waitlistSuccess\",\"function loadFeedback\",\"function applyVotedState\",\"function applyCounts\",\"feedbackGetFn\"].forEach\\(s=>console.log\\(\\(j.includes\\(s\\)?\"ok \":\"MISS \"\\)+s\\)\\)')",
-      "Bash(node \"C:/Users/MUHAMM~1/AppData/Local/Temp/claude/d--Aciano-Waqar-My-Learning-Projects-React-Native-APPS-Voice2Text/4e5396bf-98c1-48d7-b392-44fe58e0a26c/scratchpad/wire.js\")"
+      "Bash(node \"C:/Users/MUHAMM~1/AppData/Local/Temp/claude/d--Aciano-Waqar-My-Learning-Projects-React-Native-APPS-Voice2Text/4e5396bf-98c1-48d7-b392-44fe58e0a26c/scratchpad/wire.js\")",
+      "Bash(node \"C:/Users/MUHAMM~1/AppData/Local/Temp/claude/d--Aciano-Waqar-My-Learning-Projects-React-Native-APPS-Voice2Text/4e5396bf-98c1-48d7-b392-44fe58e0a26c/scratchpad/check.js\")"
     ]
   }
 }

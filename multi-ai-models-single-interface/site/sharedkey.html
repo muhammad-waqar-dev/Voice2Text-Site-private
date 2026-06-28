@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Voice2Text — The shared-API-key trap</title>
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+<link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<section id="sharedkey" class="soft"><div class="wrap reveal">
+  <div class="eyebrow">The single most important risk</div>
+  <h2>The shared-API-key trap</h2>
+  <div class="warn" style="margin-top:20px">
+    <h3>⚠️ One API key in <code>.env</code> for a public app is a trap.</h3>
+    <p style="margin:0;color:var(--ink2)">A single shared key means <b class="bad">one free quota burns for everyone in minutes</b>, <b class="bad">one abuser kills the app</b>, the key <b class="bad">will leak</b> if it touches client code, and <b class="bad">most free tiers' Terms of Service forbid</b> proxying one account to many users (→ account ban).</p>
+  </div>
+  <h3 style="margin:28px 0 10px;font-size:21px">The clean fix for a "fully open-source + public" app — combine these:</h3>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th style="width:26%">Layer</th><th style="width:30%">What</th><th>Why it solves your problem</th></tr></thead>
+      <tbody>
+        <tr><td><span class="feat">⭐ Self-host the open-source models</span><br><span class="note">Whisper, SenseVoice, Vosk, Qwen3-ASR…</span></td><td>Run them on <b>your</b> server / GPU</td><td><b class="ok">No API key, no per-day quota at all</b> — you trade per-request quota for compute. Fits "fully open-source, multiple models, public."</td></tr>
+        <tr><td><span class="feat">Per-user rate limit (Redis)</span></td><td>Cap audio-minutes per user / IP / day</td><td>Protects <b>your</b> compute from abuse even with no keys.</td></tr>
+        <tr><td><span class="feat">Orchestrator</span></td><td>Honor the user's model choice + auto-failover</td><td>Delivers Concept A + Concept B together.</td></tr>
+        <tr><td><span class="feat">Optional: BYOK</span></td><td>Users paste <b>their own</b> Groq/HF key (encrypted)</td><td><b>Their</b> quota, not yours — so there's <b>no shared key, ever.</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="compose" style="margin-top:18px">✅ <b>So:</b> <i>self-host = no shared key + unlimited (your compute) + per-user caps</i>, with BYOK as an opt-in for cloud models. <b class="bad">Never ship one shared key.</b></div>
+</div></section>
+<div class="toast" id="toast"></div>
+<script src="assets/validate.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

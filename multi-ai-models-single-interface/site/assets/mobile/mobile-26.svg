@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Models">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT: keep within x 22..278, y 60..575 -->
+
+  <text x="22" y="88" font-size="22" font-weight="700" fill="#f4f3fa">Models</text>
+
+  <!-- Featured downloading row -->
+  <rect x="22" y="104" width="256" height="94" rx="16" fill="#1a1825" stroke="#7c5cff" stroke-width="1.4"/>
+  <rect x="36" y="120" width="40" height="40" rx="11" fill="url(#g)"/>
+  <text x="56" y="146" font-size="18" text-anchor="middle">🎙️</text>
+  <text x="88" y="133" font-size="13" font-weight="700" fill="#f4f3fa">Whisper large-v3</text>
+  <text x="88" y="149" font-size="10.5" fill="#9b98ad">142 MB</text>
+  <!-- progress bar 58% -->
+  <rect x="36" y="170" width="206" height="7" rx="3.5" fill="#252333"/>
+  <rect x="36" y="170" width="119" height="7" rx="3.5" fill="url(#g)"/>
+  <text x="36" y="190" font-size="10" fill="#b794ff">Downloading…</text>
+  <text x="242" y="190" font-size="10" font-weight="700" fill="#f4f3fa" text-anchor="end">58%</text>
+
+  <!-- SenseVoice -->
+  <rect x="22" y="210" width="256" height="52" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="222" width="32" height="28" rx="8" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="50" y="242" font-size="13" text-anchor="middle">🇨🇳</text>
+  <text x="76" y="232" font-size="12.5" font-weight="600" fill="#f4f3fa">SenseVoice</text>
+  <text x="76" y="247" font-size="9.5" fill="#7c788f">Multilingual ASR</text>
+  <text x="266" y="241" font-size="10.5" font-weight="700" fill="#4ade80" text-anchor="end">Installed ✓</text>
+
+  <!-- Kotoba-Whisper -->
+  <rect x="22" y="270" width="256" height="52" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="282" width="32" height="28" rx="8" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="50" y="302" font-size="13" text-anchor="middle">🇯🇵</text>
+  <text x="76" y="292" font-size="12.5" font-weight="600" fill="#f4f3fa">Kotoba-Whisper</text>
+  <text x="76" y="307" font-size="9.5" fill="#7c788f">Japanese tuned</text>
+  <text x="266" y="301" font-size="10.5" font-weight="700" fill="#b794ff" text-anchor="end">Download ⬇</text>
+
+  <!-- Qwen3-ASR -->
+  <rect x="22" y="330" width="256" height="52" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="342" width="32" height="28" rx="8" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="50" y="362" font-size="14" text-anchor="middle">🧠</text>
+  <text x="76" y="352" font-size="12.5" font-weight="600" fill="#f4f3fa">Qwen3-ASR</text>
+  <text x="76" y="367" font-size="9.5" fill="#7c788f">General purpose</text>
+  <text x="266" y="361" font-size="10.5" font-weight="700" fill="#b794ff" text-anchor="end">Download ⬇</text>
+
+  <!-- Vosk -->
+  <rect x="22" y="390" width="256" height="52" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="402" width="32" height="28" rx="8" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="50" y="422" font-size="14" text-anchor="middle">⚡</text>
+  <text x="76" y="412" font-size="12.5" font-weight="600" fill="#f4f3fa">Vosk</text>
+  <text x="76" y="427" font-size="9.5" fill="#7c788f">50 MB · lightweight</text>
+  <text x="266" y="421" font-size="10.5" font-weight="700" fill="#4ade80" text-anchor="end">Installed ✓</text>
+
+  <!-- Footer storage -->
+  <rect x="22" y="456" width="256" height="44" rx="13" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <text x="40" y="476" font-size="14" >💾</text>
+  <text x="62" y="483" font-size="11.5" fill="#9b98ad">Storage used</text>
+  <text x="266" y="483" font-size="12" font-weight="700" fill="#f4f3fa" text-anchor="end">1.2 GB</text>
+</svg>

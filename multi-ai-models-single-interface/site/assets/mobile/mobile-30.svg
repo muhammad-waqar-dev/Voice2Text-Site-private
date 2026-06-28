@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 610" width="300" height="610" font-family="'Segoe UI', system-ui, sans-serif" role="img" aria-label="Mobile — Notifications">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset=".55" stop-color="#a64bff"/><stop offset="1" stop-color="#ff5fa2"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c5cff" stop-opacity=".5"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect x="4" y="4" width="292" height="602" rx="42" fill="#050509" stroke="#46425f" stroke-width="2.5"/>
+  <rect x="12" y="12" width="276" height="586" rx="34" fill="#0f0e17"/>
+  <rect x="118" y="14" width="64" height="18" rx="9" fill="#050509"/>
+  <text x="32" y="50" font-size="11" font-weight="700" fill="#f4f3fa">9:41</text>
+  <g fill="#f4f3fa"><rect x="248" y="45" width="3" height="6" rx="1"/><rect x="253" y="43" width="3" height="8" rx="1"/><rect x="258" y="41" width="3" height="10" rx="1"/></g>
+  <!-- CONTENT: keep within x 22..278, y 60..575 -->
+
+  <text x="22" y="88" font-size="22" font-weight="700" fill="#f4f3fa">Notifications</text>
+  <text x="22" y="108" font-size="11" fill="#9b98ad">Choose what Voice2Text can ping you about.</text>
+
+  <!-- Transcription complete (ON) -->
+  <rect x="22" y="128" width="256" height="58" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="142" width="34" height="30" rx="9" fill="url(#g)"/>
+  <text x="51" y="163" font-size="14" text-anchor="middle">✅</text>
+  <text x="78" y="153" font-size="12.5" font-weight="600" fill="#f4f3fa">Transcription complete</text>
+  <text x="78" y="169" font-size="9.5" fill="#7c788f">When a file finishes processing</text>
+  <rect x="226" y="146" width="40" height="22" rx="11" fill="url(#g)"/>
+  <circle cx="255" cy="157" r="8" fill="#ffffff"/>
+
+  <!-- Weekly summary (ON) -->
+  <rect x="22" y="196" width="256" height="58" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="210" width="34" height="30" rx="9" fill="url(#g)"/>
+  <text x="51" y="231" font-size="14" text-anchor="middle">📊</text>
+  <text x="78" y="221" font-size="12.5" font-weight="600" fill="#f4f3fa">Weekly summary</text>
+  <text x="78" y="237" font-size="9.5" fill="#7c788f">Your usage recap every Monday</text>
+  <rect x="226" y="214" width="40" height="22" rx="11" fill="url(#g)"/>
+  <circle cx="255" cy="225" r="8" fill="#ffffff"/>
+
+  <!-- Tips & tricks (OFF) -->
+  <rect x="22" y="264" width="256" height="58" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="278" width="34" height="30" rx="9" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="51" y="299" font-size="14" text-anchor="middle">💡</text>
+  <text x="78" y="289" font-size="12.5" font-weight="600" fill="#f4f3fa">Tips &amp; tricks</text>
+  <text x="78" y="305" font-size="9.5" fill="#7c788f">Get the most out of the app</text>
+  <rect x="226" y="282" width="40" height="22" rx="11" fill="#2c2940"/>
+  <circle cx="237" cy="293" r="8" fill="#9b98ad"/>
+
+  <!-- Product updates (OFF) -->
+  <rect x="22" y="332" width="256" height="58" rx="14" fill="#16151f" stroke="#252333" stroke-width="1"/>
+  <rect x="34" y="346" width="34" height="30" rx="9" fill="#1a1825" stroke="#2c2940" stroke-width="1"/>
+  <text x="51" y="367" font-size="14" text-anchor="middle">🚀</text>
+  <text x="78" y="357" font-size="12.5" font-weight="600" fill="#f4f3fa">Product updates</text>
+  <text x="78" y="373" font-size="9.5" fill="#7c788f">New features and releases</text>
+  <rect x="226" y="350" width="40" height="22" rx="11" fill="#2c2940"/>
+  <circle cx="237" cy="361" r="8" fill="#9b98ad"/>
+
+  <text x="150" y="430" font-size="10" fill="#7c788f" text-anchor="middle">You can change these anytime in Settings.</text>
+</svg>
